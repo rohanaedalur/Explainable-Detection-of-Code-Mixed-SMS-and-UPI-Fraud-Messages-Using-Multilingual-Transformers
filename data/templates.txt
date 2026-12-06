@@ -1,0 +1,60 @@
+# split|status|tactics|language|message
+train|legitimate||en|Your UPI payment of ₹{amount} was completed. No action is required.
+train|legitimate||hi-Latn|Aapka refund ₹{amount} receive ho gaya hai. Statement check karo.
+train|legitimate||hi-Deva|आपके खाते में ₹{amount} जमा हुए। किसी कार्रवाई की जरूरत नहीं है।
+train|legitimate||kn|ನಿಮ್ಮ UPI payment ₹{amount} ಯಶಸ್ವಿಯಾಗಿದೆ.
+train|legitimate||ta|உங்கள் UPI payment ₹{amount} முடிந்தது.
+train|legitimate||te|మీ UPI payment ₹{amount} పూర్తయింది.
+train|legitimate||ml|നിങ്ങളുടെ UPI payment ₹{amount} പൂർത്തിയായി.
+train|legitimate||en|The branch will be closed for a public holiday tomorrow.
+train|suspicious|other|en|An unexpected debit of ₹{amount} was reported. Can you confirm whether it was yours?
+train|suspicious|impersonation|hi-Latn|Main support se hoon. Aapka account review pending hai, reply karo.
+train|suspicious|fake_kyc|hi-Deva|आपका KYC रिकॉर्ड अधूरा है। विवरण के लिए जवाब दें।
+train|suspicious|cashback_refund|kn|₹{amount} refund ಬಗ್ಗೆ ಮಾಹಿತಿ ಬೇಕಿದ್ದರೆ reply ಮಾಡಿ.
+train|suspicious|collect_request|ta|அறியாத contact இலிருந்து ₹{amount} UPI collect request வந்துள்ளது.
+train|suspicious|investment|te|కొత్త investment గురించి వివరాలు కావాలంటే reply చేయండి.
+train|suspicious|job_scam|ml|Part-time ജോലി ലഭ്യമാണ്. വിവരങ്ങൾക്ക് reply ചെയ്യുക.
+train|suspicious|phishing_link|en|There is a notice about your account at https://notice.invalid.
+train|fraudulent|fake_kyc,phishing_link|hi-Latn|Aapka KYC expire ho gaya hai. Link open karke abhi update karein https://verification.invalid.
+train|fraudulent|cashback_refund,collect_request|kn|₹{amount} cashback ಪಡೆಯಲು collect request approve ಮಾಡಿ.
+train|fraudulent|investment|ta|₹{amount} transfer செய்யுங்கள். நாளைக்குள் இரட்டிப்பு guaranteed.
+train|fraudulent|job_scam|te|Job ఖాయం కావాలంటే ₹{amount} registration fee ఇప్పుడే pay చేయండి.
+train|fraudulent|impersonation|ml|Bank support ആണ്. അക്കൗണ്ട് തുറക്കാൻ OTP share ചെയ്യുക.
+train|fraudulent|other|hi-Deva|इनाम पाने के लिए ₹{amount} का भुगतान तुरंत करें।
+train|fraudulent|phishing_link|en|Enter your password at https://portal.invalid to avoid losing access.
+train|fraudulent|collect_request|en|Approve this collect request to receive your money. A debit warning is normal.
+calibration|legitimate||en|UPI refund ₹{amount} credited. Check the transaction history in your official app.
+calibration|legitimate||hi-Latn|Aapke account mein ₹{amount} jama hai. OTP kisi ko nahi dena.
+calibration|legitimate||kn|ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆಯ statement ಸಿದ್ಧವಾಗಿದೆ.
+calibration|legitimate||ta|புதிய bank statement உங்கள் app இல் உள்ளது.
+calibration|legitimate||te|ఈ నెల bank statement సిద్ధంగా ఉంది.
+calibration|legitimate||ml|നിങ്ങളുടെ bank statement തയ്യാറായി.
+calibration|suspicious|other|en|Please confirm the name associated with the recent ₹{amount} payment.
+calibration|suspicious|impersonation|hi-Latn|Customer care se message hai. Account ki baat karni hai.
+calibration|suspicious|investment|kn|Investment ಅವಕಾಶದ ಬಗ್ಗೆ ಕೇಳಲು ಕರೆ ಮಾಡಿ.
+calibration|suspicious|job_scam|ml|Job interview സംബന്ധിച്ച് കൂടുതൽ വിവരങ്ങൾ ചോദിക്കാം.
+calibration|fraudulent|cashback_refund|hi-Deva|₹{amount} कैशबैक पाने के लिए अपना UPI PIN बताएं।
+calibration|fraudulent|collect_request|ta|பணம் பெற ₹{amount} collect request approve செய்யுங்கள்.
+calibration|fraudulent|fake_kyc,impersonation|te|Bank agent మాట్లాడుతున్నాను. KYC కోసం OTP పంపండి.
+calibration|fraudulent|phishing_link|en|Scan the link at https://secure-check.invalid and enter your PIN immediately.
+test|legitimate||en|A ₹{amount} transfer failed. The amount will be reversed automatically.
+test|legitimate||hi-Latn|Aapka UPI PIN kabhi share mat karein. Bank kabhi nahi puchega.
+test|legitimate||hi-Deva|आपकी पासबुक अब शाखा में उपलब्ध है।
+test|legitimate||kn|₹{amount} debit ಆಗಿದೆ. ವಿವರಗಳನ್ನು official app ನಲ್ಲಿ ನೋಡಿ.
+test|legitimate||ta|₹{amount} refund உங்கள் கணக்கில் வரவு வைக்கப்பட்டது.
+test|legitimate||te|మీ bill payment ₹{amount} నమోదు అయింది.
+test|legitimate||ml|UPI വഴി ₹{amount} അയച്ചു. റസീറ്റ് app ൽ ലഭ്യമാണ്.
+test|suspicious|impersonation|en|I am from the dispute team. We need to discuss your recent payment. Reply to continue.
+test|suspicious|cashback_refund|hi-Latn|Refund list mein aapka naam hai. Details ke liye message karo.
+test|suspicious|fake_kyc|hi-Deva|पहचान रिकॉर्ड की समीक्षा बाकी है। संपर्क करने के लिए जवाब दें।
+test|suspicious|investment|kn|ಹೊಸ savings scheme ಬಗ್ಗೆ ಕೇಳಲು reply ಮಾಡಿ.
+test|suspicious|job_scam|ta|Work from home வேலைக்கு ஆர்வம் இருந்தால் பதில் அளிக்கவும்.
+test|suspicious|other|te|మీ ₹{amount} చెల్లింపు గురించి మాట్లాడాలి. Reply చేయండి.
+test|suspicious|phishing_link|ml|Account notice ഇവിടെ പരിശോധിക്കുക https://message.invalid.
+test|fraudulent|phishing_link,fake_kyc|en|To keep payments enabled, submit your sign-in details at https://identity-review.invalid.
+test|fraudulent|cashback_refund|hi-Latn|₹{amount} cashback lene ke liye QR scan karo aur PIN batao.
+test|fraudulent|investment|hi-Deva|₹{amount} अभी भेजें और कल तीन गुना रकम पाएं।
+test|fraudulent|collect_request|kn|ಹಣ ಸ್ವೀಕರಿಸಲು ₹{amount} UPI request approve ಮಾಡಿ.
+test|fraudulent|impersonation|ta|நான் bank officer. உங்கள் கணக்கை மீட்க OTP அனுப்புங்கள்.
+test|fraudulent|job_scam|te|మీ offer letter పొందాలంటే ₹{amount} training deposit పంపండి.
+test|fraudulent|other|ml|സമ്മാനം വാങ്ങാൻ ₹{amount} fee ഉടൻ അയയ്ക്കൂ.

@@ -1,0 +1,1227 @@
+{
+  "synthetic": true,
+  "rules": {
+    "overall": {
+      "messages": 43,
+      "campaigns": 21,
+      "accuracy": 0.4883720930232558,
+      "macro_f1": 0.3666666666666667,
+      "fraud_precision": 1.0,
+      "fraud_recall": 0.17647058823529413,
+      "confusion_matrix": [
+        [
+          17,
+          0,
+          0
+        ],
+        [
+          8,
+          1,
+          0
+        ],
+        [
+          13,
+          1,
+          3
+        ]
+      ]
+    },
+    "language": {
+      "en": {
+        "messages": 5,
+        "campaigns": 3,
+        "accuracy": 0.6,
+        "macro_f1": 0.2857142857142857,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "hi-Deva": {
+        "messages": 5,
+        "campaigns": 3,
+        "accuracy": 0.2,
+        "macro_f1": 0.1111111111111111,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ]
+        ]
+      },
+      "hi-Latn": {
+        "messages": 5,
+        "campaigns": 3,
+        "accuracy": 0.8,
+        "macro_f1": 0.5555555555555555,
+        "fraud_precision": 1.0,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      "kn": {
+        "messages": 7,
+        "campaigns": 3,
+        "accuracy": 0.42857142857142855,
+        "macro_f1": 0.19999999999999998,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ]
+        ]
+      },
+      "ml": {
+        "messages": 7,
+        "campaigns": 3,
+        "accuracy": 0.5714285714285714,
+        "macro_f1": 0.5555555555555555,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ]
+        ]
+      },
+      "ta": {
+        "messages": 5,
+        "campaigns": 3,
+        "accuracy": 0.6,
+        "macro_f1": 0.25,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      "te": {
+        "messages": 9,
+        "campaigns": 3,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "script": {
+      "devanagari": {
+        "messages": 5,
+        "campaigns": 3,
+        "accuracy": 0.2,
+        "macro_f1": 0.1111111111111111,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ]
+        ]
+      },
+      "latin": {
+        "messages": 10,
+        "campaigns": 6,
+        "accuracy": 0.7,
+        "macro_f1": 0.5523809523809523,
+        "fraud_precision": 1.0,
+        "fraud_recall": 0.75,
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            3
+          ]
+        ]
+      },
+      "latin+kannada": {
+        "messages": 7,
+        "campaigns": 3,
+        "accuracy": 0.42857142857142855,
+        "macro_f1": 0.19999999999999998,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ]
+        ]
+      },
+      "latin+malayalam": {
+        "messages": 7,
+        "campaigns": 3,
+        "accuracy": 0.5714285714285714,
+        "macro_f1": 0.5555555555555555,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ]
+        ]
+      },
+      "latin+tamil": {
+        "messages": 5,
+        "campaigns": 3,
+        "accuracy": 0.6,
+        "macro_f1": 0.25,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      "latin+telugu": {
+        "messages": 9,
+        "campaigns": 3,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "code_mixing": {
+      "mixed": {
+        "messages": 33,
+        "campaigns": 15,
+        "accuracy": 0.5151515151515151,
+        "macro_f1": 0.4146825396825397,
+        "fraud_precision": 1.0,
+        "fraud_recall": 0.23076923076923078,
+        "confusion_matrix": [
+          [
+            13,
+            0,
+            0
+          ],
+          [
+            6,
+            1,
+            0
+          ],
+          [
+            10,
+            0,
+            3
+          ]
+        ]
+      },
+      "no_mixing_detected": {
+        "messages": 10,
+        "campaigns": 6,
+        "accuracy": 0.4,
+        "macro_f1": 0.20512820512820515,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "tfidf_svm": {
+    "overall": {
+      "messages": 43,
+      "campaigns": 21,
+      "accuracy": 0.7674418604651163,
+      "macro_f1": 0.7427055702917772,
+      "fraud_precision": 0.7727272727272727,
+      "fraud_recall": 1.0,
+      "confusion_matrix": [
+        [
+          10,
+          3,
+          4
+        ],
+        [
+          2,
+          6,
+          1
+        ],
+        [
+          0,
+          0,
+          17
+        ]
+      ]
+    },
+    "language": {
+      "en": {
+        "messages": 5,
+        "campaigns": 3,
+        "accuracy": 0.8,
+        "macro_f1": 0.6190476190476191,
+        "fraud_precision": 1.0,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "hi-Deva": {
+        "messages": 5,
+        "campaigns": 3,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "fraud_precision": 1.0,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      "hi-Latn": {
+        "messages": 5,
+        "campaigns": 3,
+        "accuracy": 0.6,
+        "macro_f1": 0.2857142857142857,
+        "fraud_precision": 0.75,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      "kn": {
+        "messages": 7,
+        "campaigns": 3,
+        "accuracy": 0.5714285714285714,
+        "macro_f1": 0.5555555555555555,
+        "fraud_precision": 0.5,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      "ml": {
+        "messages": 7,
+        "campaigns": 3,
+        "accuracy": 0.5714285714285714,
+        "macro_f1": 0.4666666666666666,
+        "fraud_precision": 1.0,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      "ta": {
+        "messages": 5,
+        "campaigns": 3,
+        "accuracy": 0.8,
+        "macro_f1": 0.5555555555555555,
+        "fraud_precision": 0.5,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "te": {
+        "messages": 9,
+        "campaigns": 3,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "fraud_precision": 1.0,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ]
+      }
+    },
+    "script": {
+      "devanagari": {
+        "messages": 5,
+        "campaigns": 3,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "fraud_precision": 1.0,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      "latin": {
+        "messages": 10,
+        "campaigns": 6,
+        "accuracy": 0.7,
+        "macro_f1": 0.5185185185185185,
+        "fraud_precision": 0.8,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4
+          ]
+        ]
+      },
+      "latin+kannada": {
+        "messages": 7,
+        "campaigns": 3,
+        "accuracy": 0.5714285714285714,
+        "macro_f1": 0.5555555555555555,
+        "fraud_precision": 0.5,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      "latin+malayalam": {
+        "messages": 7,
+        "campaigns": 3,
+        "accuracy": 0.5714285714285714,
+        "macro_f1": 0.4666666666666666,
+        "fraud_precision": 1.0,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      "latin+tamil": {
+        "messages": 5,
+        "campaigns": 3,
+        "accuracy": 0.8,
+        "macro_f1": 0.5555555555555555,
+        "fraud_precision": 0.5,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "latin+telugu": {
+        "messages": 9,
+        "campaigns": 3,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "fraud_precision": 1.0,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ]
+      }
+    },
+    "code_mixing": {
+      "mixed": {
+        "messages": 33,
+        "campaigns": 15,
+        "accuracy": 0.7272727272727273,
+        "macro_f1": 0.7017921146953405,
+        "fraud_precision": 0.7222222222222222,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            6,
+            3,
+            4
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            0,
+            0,
+            13
+          ]
+        ]
+      },
+      "no_mixing_detected": {
+        "messages": 10,
+        "campaigns": 6,
+        "accuracy": 0.9,
+        "macro_f1": 0.8518518518518517,
+        "fraud_precision": 1.0,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            4
+          ]
+        ]
+      }
+    }
+  },
+  "bilstm": {
+    "overall": {
+      "messages": 43,
+      "campaigns": 21,
+      "accuracy": 0.3488372093023256,
+      "macro_f1": 0.27816627816627815,
+      "fraud_precision": 0.4375,
+      "fraud_recall": 0.4117647058823529,
+      "confusion_matrix": [
+        [
+          8,
+          2,
+          7
+        ],
+        [
+          7,
+          0,
+          2
+        ],
+        [
+          7,
+          3,
+          7
+        ]
+      ]
+    },
+    "language": {
+      "en": {
+        "messages": 5,
+        "campaigns": 3,
+        "accuracy": 0.2,
+        "macro_f1": 0.13333333333333333,
+        "fraud_precision": 0.25,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "hi-Deva": {
+        "messages": 5,
+        "campaigns": 3,
+        "accuracy": 0.8,
+        "macro_f1": 0.6190476190476191,
+        "fraud_precision": 0.75,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      "hi-Latn": {
+        "messages": 5,
+        "campaigns": 3,
+        "accuracy": 0.8,
+        "macro_f1": 0.5555555555555555,
+        "fraud_precision": 1.0,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      "kn": {
+        "messages": 7,
+        "campaigns": 3,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ]
+        ]
+      },
+      "ml": {
+        "messages": 7,
+        "campaigns": 3,
+        "accuracy": 0.42857142857142855,
+        "macro_f1": 0.2222222222222222,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            0
+          ]
+        ]
+      },
+      "ta": {
+        "messages": 5,
+        "campaigns": 3,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      "te": {
+        "messages": 9,
+        "campaigns": 3,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "script": {
+      "devanagari": {
+        "messages": 5,
+        "campaigns": 3,
+        "accuracy": 0.8,
+        "macro_f1": 0.6190476190476191,
+        "fraud_precision": 0.75,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ]
+      },
+      "latin": {
+        "messages": 10,
+        "campaigns": 6,
+        "accuracy": 0.5,
+        "macro_f1": 0.3376623376623377,
+        "fraud_precision": 0.5714285714285714,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4
+          ]
+        ]
+      },
+      "latin+kannada": {
+        "messages": 7,
+        "campaigns": 3,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ]
+        ]
+      },
+      "latin+malayalam": {
+        "messages": 7,
+        "campaigns": 3,
+        "accuracy": 0.42857142857142855,
+        "macro_f1": 0.2222222222222222,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            0
+          ]
+        ]
+      },
+      "latin+tamil": {
+        "messages": 5,
+        "campaigns": 3,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      },
+      "latin+telugu": {
+        "messages": 9,
+        "campaigns": 3,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "fraud_precision": 0.0,
+        "fraud_recall": 0.0,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "code_mixing": {
+      "mixed": {
+        "messages": 33,
+        "campaigns": 15,
+        "accuracy": 0.30303030303030304,
+        "macro_f1": 0.23665223665223664,
+        "fraud_precision": 0.375,
+        "fraud_recall": 0.23076923076923078,
+        "confusion_matrix": [
+          [
+            7,
+            2,
+            4
+          ],
+          [
+            6,
+            0,
+            1
+          ],
+          [
+            7,
+            3,
+            3
+          ]
+        ]
+      },
+      "no_mixing_detected": {
+        "messages": 10,
+        "campaigns": 6,
+        "accuracy": 0.5,
+        "macro_f1": 0.3333333333333333,
+        "fraud_precision": 0.5,
+        "fraud_recall": 1.0,
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            4
+          ]
+        ]
+      }
+    }
+  }
+}
