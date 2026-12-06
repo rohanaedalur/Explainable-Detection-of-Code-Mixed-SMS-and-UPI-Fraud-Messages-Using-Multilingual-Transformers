@@ -55,3 +55,11 @@ The presentation supplies example messages and design requirements. The `data/te
 To train with a reviewed dataset, pass `--data path/to/messages.csv` to both experiment commands. The CSV fields are `text,label,tactics,language,campaign,split`. Supply the split values `train`, `calibration`, and `test`. Put near-duplicate campaigns into a single split and quote comma-separated tactic labels in CSV. Supported tactic names are `phishing_link`, `fake_kyc`, `cashback_refund`, `impersonation`, `collect_request`, `investment`, `job_scam`, and `other`. Legitimate examples have an empty tactics field. Reviewers should de-identify free-form names and other unusual identifiers before ingest.
 
 Synthetic test results measure behavior on a small set of authored scenarios. Treat the scores and risk probabilities as experimental. Production evaluation needs reviewed real messages, larger per-language samples, and independent validation. The service estimates text risk and leaves payment decisions to the user or an authorized reviewer.
+
+See [Experiment results](reports/RESULTS.md) for the held-out comparison and the JSON reports for language, script, and code-mixing breakdowns.
+
+## References
+
+- Khanuja et al. (2021), [MuRIL](https://arxiv.org/abs/2103.10730)
+- Conneau et al. (2020), [XLM-R](https://aclanthology.org/2020.acl-main.747/)
+- Ribeiro et al. (2016), [LIME](https://doi.org/10.1145/2939672.2939778)

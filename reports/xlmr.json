@@ -1,0 +1,483 @@
+{
+  "overall": {
+    "messages": 43,
+    "campaigns": 21,
+    "accuracy": 0.5348837209302325,
+    "macro_f1": 0.4765432098765432,
+    "fraud_precision": 0.4594594594594595,
+    "fraud_recall": 1.0,
+    "confusion_matrix": [
+      [
+        3,
+        0,
+        14
+      ],
+      [
+        0,
+        3,
+        6
+      ],
+      [
+        0,
+        0,
+        17
+      ]
+    ],
+    "fraud_brier": 0.2434338480234146,
+    "fraud_ece_10_bins": 0.25093797195789425,
+    "tactic_micro_f1": 0.2978723404255319,
+    "uncalibrated_fraud_brier": 0.29128628969192505
+  },
+  "language": {
+    "en": {
+      "messages": 5,
+      "campaigns": 3,
+      "accuracy": 0.4,
+      "macro_f1": 0.4666666666666666,
+      "fraud_precision": 0.25,
+      "fraud_recall": 1.0,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "fraud_brier": 0.2981914281845093,
+      "fraud_ece_10_bins": 0.5382415056228638,
+      "tactic_micro_f1": 0.14285714285714285
+    },
+    "hi-Deva": {
+      "messages": 5,
+      "campaigns": 3,
+      "accuracy": 0.8,
+      "macro_f1": 0.6190476190476191,
+      "fraud_precision": 0.75,
+      "fraud_recall": 1.0,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "fraud_brier": 0.16998887062072754,
+      "fraud_ece_10_bins": 0.25767840743064885,
+      "tactic_micro_f1": 0.4
+    },
+    "hi-Latn": {
+      "messages": 5,
+      "campaigns": 3,
+      "accuracy": 0.6,
+      "macro_f1": 0.25,
+      "fraud_precision": 0.6,
+      "fraud_recall": 1.0,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "fraud_brier": 0.15062560141086578,
+      "fraud_ece_10_bins": 0.3726689577102661,
+      "tactic_micro_f1": 0.4444444444444444
+    },
+    "kn": {
+      "messages": 7,
+      "campaigns": 3,
+      "accuracy": 0.42857142857142855,
+      "macro_f1": 0.19999999999999998,
+      "fraud_precision": 0.42857142857142855,
+      "fraud_recall": 1.0,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "fraud_brier": 0.3150483965873718,
+      "fraud_ece_10_bins": 0.41089697395052227,
+      "tactic_micro_f1": 0.10526315789473684
+    },
+    "ml": {
+      "messages": 7,
+      "campaigns": 3,
+      "accuracy": 0.42857142857142855,
+      "macro_f1": 0.19999999999999998,
+      "fraud_precision": 0.42857142857142855,
+      "fraud_recall": 1.0,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "fraud_brier": 0.26169925928115845,
+      "fraud_ece_10_bins": 0.19141875420297894,
+      "tactic_micro_f1": 0.2962962962962963
+    },
+    "ta": {
+      "messages": 5,
+      "campaigns": 3,
+      "accuracy": 0.4,
+      "macro_f1": 0.4666666666666666,
+      "fraud_precision": 0.25,
+      "fraud_recall": 1.0,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "fraud_brier": 0.28148752450942993,
+      "fraud_ece_10_bins": 0.3538949608802795,
+      "tactic_micro_f1": 0.15384615384615385
+    },
+    "te": {
+      "messages": 9,
+      "campaigns": 3,
+      "accuracy": 0.6666666666666666,
+      "macro_f1": 0.5555555555555555,
+      "fraud_precision": 0.5,
+      "fraud_recall": 1.0,
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "fraud_brier": 0.214328333735466,
+      "fraud_ece_10_bins": 0.45780908068021137,
+      "tactic_micro_f1": 0.4
+    }
+  },
+  "script": {
+    "devanagari": {
+      "messages": 5,
+      "campaigns": 3,
+      "accuracy": 0.8,
+      "macro_f1": 0.6190476190476191,
+      "fraud_precision": 0.75,
+      "fraud_recall": 1.0,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "fraud_brier": 0.16998887062072754,
+      "fraud_ece_10_bins": 0.25767840743064885,
+      "tactic_micro_f1": 0.4
+    },
+    "latin": {
+      "messages": 10,
+      "campaigns": 6,
+      "accuracy": 0.5,
+      "macro_f1": 0.42735042735042733,
+      "fraud_precision": 0.4444444444444444,
+      "fraud_recall": 1.0,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ],
+      "fraud_brier": 0.22440853714942932,
+      "fraud_ece_10_bins": 0.3715484082698822,
+      "tactic_micro_f1": 0.3125
+    },
+    "latin+kannada": {
+      "messages": 7,
+      "campaigns": 3,
+      "accuracy": 0.42857142857142855,
+      "macro_f1": 0.19999999999999998,
+      "fraud_precision": 0.42857142857142855,
+      "fraud_recall": 1.0,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "fraud_brier": 0.3150483965873718,
+      "fraud_ece_10_bins": 0.41089697395052227,
+      "tactic_micro_f1": 0.10526315789473684
+    },
+    "latin+malayalam": {
+      "messages": 7,
+      "campaigns": 3,
+      "accuracy": 0.42857142857142855,
+      "macro_f1": 0.19999999999999998,
+      "fraud_precision": 0.42857142857142855,
+      "fraud_recall": 1.0,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "fraud_brier": 0.26169925928115845,
+      "fraud_ece_10_bins": 0.19141875420297894,
+      "tactic_micro_f1": 0.2962962962962963
+    },
+    "latin+tamil": {
+      "messages": 5,
+      "campaigns": 3,
+      "accuracy": 0.4,
+      "macro_f1": 0.4666666666666666,
+      "fraud_precision": 0.25,
+      "fraud_recall": 1.0,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "fraud_brier": 0.28148752450942993,
+      "fraud_ece_10_bins": 0.3538949608802795,
+      "tactic_micro_f1": 0.15384615384615385
+    },
+    "latin+telugu": {
+      "messages": 9,
+      "campaigns": 3,
+      "accuracy": 0.6666666666666666,
+      "macro_f1": 0.5555555555555555,
+      "fraud_precision": 0.5,
+      "fraud_recall": 1.0,
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "fraud_brier": 0.214328333735466,
+      "fraud_ece_10_bins": 0.45780908068021137,
+      "tactic_micro_f1": 0.4
+    }
+  },
+  "code_mixing": {
+    "mixed": {
+      "messages": 33,
+      "campaigns": 15,
+      "accuracy": 0.5151515151515151,
+      "macro_f1": 0.4146825396825397,
+      "fraud_precision": 0.4482758620689655,
+      "fraud_recall": 1.0,
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          10
+        ],
+        [
+          0,
+          1,
+          6
+        ],
+        [
+          0,
+          0,
+          13
+        ]
+      ],
+      "fraud_brier": 0.2462652623653412,
+      "fraud_ece_10_bins": 0.23181219263510272,
+      "tactic_micro_f1": 0.29906542056074764
+    },
+    "no_mixing_detected": {
+      "messages": 10,
+      "campaigns": 6,
+      "accuracy": 0.6,
+      "macro_f1": 0.5555555555555555,
+      "fraud_precision": 0.5,
+      "fraud_recall": 1.0,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ],
+      "fraud_brier": 0.23409013450145721,
+      "fraud_ece_10_bins": 0.39795997142791745,
+      "tactic_micro_f1": 0.29411764705882354
+    }
+  },
+  "experiment": {
+    "backbone": "FacebookAI/xlm-roberta-base",
+    "synthetic": true,
+    "device": "cpu",
+    "epochs": 4,
+    "lr": 0.0003,
+    "seed": 42,
+    "encoder_layers_unfrozen": 1,
+    "batch_size": 8,
+    "max_length": 128,
+    "loss": [
+      1.7476181473050798,
+      1.6516447578157698,
+      1.3780136108398438,
+      0.9253329038619995
+    ],
+    "temperature": 1.6422876764155154,
+    "fraud_threshold": 0.4953843355178833,
+    "calibration_recall_target": 0.9,
+    "split_sizes": {
+      "train": 52,
+      "calibration": 24,
+      "test": 43
+    },
+    "models_weights_source": "local checkpoint"
+  }
+}
