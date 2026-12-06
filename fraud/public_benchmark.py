@@ -20,6 +20,7 @@ from sklearn.pipeline import FeatureUnion, make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 from .public_data import CLASSES
+from .text import language_signals
 
 
 def lexical_model():
@@ -78,13 +79,17 @@ def nested_subset(rows, maximum, rng):
     return np.array(sorted(selected))
 
 
-def bootstrap(rows, labels, predictions):
+def bootstrap(rows, labels, predictions, reference=None):
     groups = list(groups_for(rows).values())
     rng = np.random.default_rng(2026)
     values = []
     for _ in range(400):
         sample = np.concatenate([groups[i] for i in rng.integers(0, len(groups), len(groups))])
-        values.append(f1_score(labels[sample], predictions[sample], average="macro", labels=range(3), zero_division=0))
+        options = {"average": "macro", "labels": range(3), "zero_division": 0}
+        score = f1_score(labels[sample], predictions[sample], **options)
+        if reference is not None:
+            score -= f1_score(labels[sample], reference[sample], **options)
+        values.append(score)
     return np.percentile(values, [2.5, 97.5]).tolist()
 
 
@@ -111,6 +116,12 @@ def transfer(rows, probabilities, threshold):
         subsets["all"].append(i)
         subsets[f'language/{row["language"]}'].append(i)
         subsets[f'subtype/{row["subtype"]}'].append(i)
+        text = re.sub(r"\b(?:UPI_ID|PHONE_NUMBER|ACCOUNT_NUMBER|EMAIL_ADDRESS)\b", "", row["text"])
+        signals = language_signals(text)
+        if signals["code_mixed"]:
+            subsets["heuristic_code_mixed"].append(i)
+        if {"latin", "devanagari"} <= set(signals["scripts"]):
+            subsets["script/latin_and_devanagari"].append(i)
         if re.search(r"\b(?:upi|bhim)\b|यूपीआई", row["text"], re.I):
             subsets["explicit_upi_or_bhim_mentions"].append(i)
     result = {}
@@ -207,6 +218,8 @@ def run(args):
             [rows[i] for i in all_train], budget, np.random.default_rng(42))]
         probabilities, fitted = fit_models(embeddings, texts, labels, train, cal)
 
+        lexical_threshold, _ = fit_threshold(probabilities["tfidf"][cal], labels[cal])
+        reference = predict_classes(probabilities["tfidf"][test], lexical_threshold)
         metrics = {}
         for name, probs in probabilities.items():
             threshold, constraint_met = fit_threshold(probs[cal], labels[cal])
@@ -217,6 +230,9 @@ def run(args):
                 metrics[name]["semantic_weight"] = fitted[name]["semantic_weight"]
             if full:
                 metrics[name]["imc_india"] = transfer(external_rows, probs[external], threshold)
+                if name != "tfidf":
+                    metrics[name]["mendeley"]["macro_f1_delta_vs_tfidf_95ci"] = bootstrap(
+                        test_rows, labels[test], predict_classes(probs[test], threshold), reference=reference)
 
         reports[str(budget)] = {"training_messages": len(train),
                                 "training_classes": dict(Counter(rows[i]["label"] for i in train)),

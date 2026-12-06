@@ -186,6 +186,95 @@
         },
         "calibration_precision_target_met": true
       },
+      "muril": {
+        "mendeley": {
+          "accuracy": 0.9432624113475178,
+          "macro_f1": 0.7788609702526029,
+          "classes": {
+            "ham": {
+              "precision": 0.9855670103092784,
+              "recall": 0.9865841073271414,
+              "f1-score": 0.9860752965446106,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.6216216216216216,
+              "recall": 0.8023255813953488,
+              "f1-score": 0.700507614213198,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.8297872340425532,
+              "recall": 0.5342465753424658,
+              "f1-score": 0.65,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.8306468715386082,
+          "smishing_average_precision": 0.8582315154849797,
+          "smishing_brier": 0.022259437898138567,
+          "reliability_curve": [
+            [
+              0.00024018349049058238,
+              0.0
+            ],
+            [
+              0.0006450365420927723,
+              0.0
+            ],
+            [
+              0.0011378508269640638,
+              0.0
+            ],
+            [
+              0.00186342184485587,
+              0.0
+            ],
+            [
+              0.003020815896575338,
+              0.0
+            ],
+            [
+              0.004600994674461568,
+              0.0
+            ],
+            [
+              0.00824018925807648,
+              0.0
+            ],
+            [
+              0.018616035030918226,
+              0.0
+            ],
+            [
+              0.07931199836995716,
+              0.07079646017699115
+            ],
+            [
+              0.6719068358339357,
+              0.5752212389380531
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              956,
+              12,
+              1
+            ],
+            [
+              10,
+              69,
+              7
+            ],
+            [
+              4,
+              30,
+              39
+            ]
+          ]
+        },
+        "calibration_precision_target_met": true
+      },
       "hybrid_xlmr": {
         "mendeley": {
           "accuracy": 0.9556737588652482,
@@ -275,6 +364,96 @@
         },
         "calibration_precision_target_met": true,
         "semantic_weight": 0.65
+      },
+      "hybrid_muril": {
+        "mendeley": {
+          "accuracy": 0.9547872340425532,
+          "macro_f1": 0.8319323028943068,
+          "classes": {
+            "ham": {
+              "precision": 0.9776876267748479,
+              "recall": 0.9948400412796697,
+              "f1-score": 0.9861892583120204,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.7407407407407407,
+              "recall": 0.6976744186046512,
+              "f1-score": 0.718562874251497,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.8688524590163934,
+              "recall": 0.726027397260274,
+              "f1-score": 0.7910447761194029,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.6670407563743359,
+          "smishing_average_precision": 0.9113014079930679,
+          "smishing_brier": 0.017586453135399405,
+          "reliability_curve": [
+            [
+              0.000984673180528638,
+              0.0
+            ],
+            [
+              0.001543529549141445,
+              0.0
+            ],
+            [
+              0.0022243890348192037,
+              0.0
+            ],
+            [
+              0.002983928354731825,
+              0.0
+            ],
+            [
+              0.004028735046295234,
+              0.0
+            ],
+            [
+              0.005778027231844432,
+              0.0
+            ],
+            [
+              0.00875503941744131,
+              0.0
+            ],
+            [
+              0.01749344946769555,
+              0.0
+            ],
+            [
+              0.06523646625084513,
+              0.035398230088495575
+            ],
+            [
+              0.6496041589523236,
+              0.6106194690265486
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              964,
+              4,
+              1
+            ],
+            [
+              19,
+              60,
+              7
+            ],
+            [
+              3,
+              17,
+              53
+            ]
+          ]
+        },
+        "calibration_precision_target_met": true,
+        "semantic_weight": 0.55
       }
     }
   },
@@ -465,6 +644,95 @@
         },
         "calibration_precision_target_met": true
       },
+      "muril": {
+        "mendeley": {
+          "accuracy": 0.9609929078014184,
+          "macro_f1": 0.8670603759187743,
+          "classes": {
+            "ham": {
+              "precision": 0.9927083333333333,
+              "recall": 0.9834881320949432,
+              "f1-score": 0.9880767236910316,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.7047619047619048,
+              "recall": 0.8604651162790697,
+              "f1-score": 0.774869109947644,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.9047619047619048,
+              "recall": 0.7808219178082192,
+              "f1-score": 0.8382352941176471,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.6856987261547276,
+          "smishing_average_precision": 0.8869869140170632,
+          "smishing_brier": 0.01920170576145738,
+          "reliability_curve": [
+            [
+              8.291588468012613e-06,
+              0.0
+            ],
+            [
+              3.203528499797957e-05,
+              0.0
+            ],
+            [
+              8.490964484090028e-05,
+              0.0
+            ],
+            [
+              0.00017528748220775692,
+              0.0
+            ],
+            [
+              0.00039938273882743987,
+              0.0
+            ],
+            [
+              0.0008215266860157112,
+              0.0
+            ],
+            [
+              0.0019422809294387712,
+              0.0
+            ],
+            [
+              0.006434866379133769,
+              0.0
+            ],
+            [
+              0.04541588645369073,
+              0.061946902654867256
+            ],
+            [
+              0.6789220255759585,
+              0.584070796460177
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              953,
+              15,
+              1
+            ],
+            [
+              7,
+              74,
+              5
+            ],
+            [
+              0,
+              16,
+              57
+            ]
+          ]
+        },
+        "calibration_precision_target_met": true
+      },
       "hybrid_xlmr": {
         "mendeley": {
           "accuracy": 0.9609929078014184,
@@ -549,6 +817,96 @@
               3,
               16,
               54
+            ]
+          ]
+        },
+        "calibration_precision_target_met": true,
+        "semantic_weight": 0.35000000000000003
+      },
+      "hybrid_muril": {
+        "mendeley": {
+          "accuracy": 0.9707446808510638,
+          "macro_f1": 0.8922409126721345,
+          "classes": {
+            "ham": {
+              "precision": 0.984725050916497,
+              "recall": 0.9979360165118679,
+              "f1-score": 0.99128651973347,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.8292682926829268,
+              "recall": 0.7906976744186046,
+              "f1-score": 0.8095238095238095,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.9375,
+              "recall": 0.821917808219178,
+              "f1-score": 0.8759124087591241,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.6778119079825542,
+          "smishing_average_precision": 0.9467472625997206,
+          "smishing_brier": 0.013312640468588833,
+          "reliability_curve": [
+            [
+              0.0002786997099268147,
+              0.0
+            ],
+            [
+              0.0005051912697090465,
+              0.0
+            ],
+            [
+              0.0006999151576161695,
+              0.0
+            ],
+            [
+              0.0009954267287137497,
+              0.0
+            ],
+            [
+              0.0014531920428814003,
+              0.0
+            ],
+            [
+              0.0021863437082251928,
+              0.0
+            ],
+            [
+              0.0035717608843305643,
+              0.0
+            ],
+            [
+              0.006825625323618456,
+              0.0
+            ],
+            [
+              0.041960824312599794,
+              0.035398230088495575
+            ],
+            [
+              0.6735014741805183,
+              0.6106194690265486
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              967,
+              2,
+              0
+            ],
+            [
+              14,
+              68,
+              4
+            ],
+            [
+              1,
+              12,
+              60
             ]
           ]
         },
@@ -671,6 +1029,12 @@
             "recall": 0.5555555555555556,
             "template_weighted_recall": 0.5
           },
+          "heuristic_code_mixed": {
+            "messages": 110,
+            "template_groups": 82,
+            "recall": 0.08181818181818182,
+            "template_weighted_recall": 0.08536585365853659
+          },
           "language/": {
             "messages": 1,
             "template_groups": 1,
@@ -718,6 +1082,12 @@
             "template_groups": 8,
             "recall": 0.0,
             "template_weighted_recall": 0.0
+          },
+          "script/latin_and_devanagari": {
+            "messages": 100,
+            "template_groups": 73,
+            "recall": 0.04,
+            "template_weighted_recall": 0.0410958904109589
           },
           "subtype/banking": {
             "messages": 1572,
@@ -846,6 +1216,10 @@
           "group_bootstrap_macro_f1_95ci": [
             0.8265043804932488,
             0.9162715723202041
+          ],
+          "macro_f1_delta_vs_tfidf_95ci": [
+            -0.07469424515477822,
+            0.018970987405318867
           ]
         },
         "calibration_precision_target_met": true,
@@ -861,6 +1235,12 @@
             "template_groups": 8,
             "recall": 0.8888888888888888,
             "template_weighted_recall": 0.875
+          },
+          "heuristic_code_mixed": {
+            "messages": 110,
+            "template_groups": 82,
+            "recall": 0.6363636363636364,
+            "template_weighted_recall": 0.5652439024390244
           },
           "language/": {
             "messages": 1,
@@ -910,6 +1290,12 @@
             "recall": 0.875,
             "template_weighted_recall": 0.875
           },
+          "script/latin_and_devanagari": {
+            "messages": 100,
+            "template_groups": 73,
+            "recall": 0.63,
+            "template_weighted_recall": 0.5527397260273973
+          },
           "subtype/banking": {
             "messages": 1572,
             "template_groups": 737,
@@ -939,6 +1325,213 @@
             "template_groups": 231,
             "recall": 0.8532423208191127,
             "template_weighted_recall": 0.8225108225108225
+          },
+          "subtype/wrong number": {
+            "messages": 4,
+            "template_groups": 4,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          }
+        }
+      },
+      "muril": {
+        "mendeley": {
+          "accuracy": 0.9601063829787234,
+          "macro_f1": 0.8549342609442555,
+          "classes": {
+            "ham": {
+              "precision": 0.9958246346555324,
+              "recall": 0.9845201238390093,
+              "f1-score": 0.9901401141670991,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.7142857142857143,
+              "recall": 0.813953488372093,
+              "f1-score": 0.7608695652173914,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.8194444444444444,
+              "recall": 0.8082191780821918,
+              "f1-score": 0.8137931034482758,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.49365467157801657,
+          "smishing_average_precision": 0.9069813716999885,
+          "smishing_brier": 0.01648768912309041,
+          "reliability_curve": [
+            [
+              4.7189952370658784e-07,
+              0.0
+            ],
+            [
+              2.605610037022422e-06,
+              0.0
+            ],
+            [
+              9.658799360029566e-06,
+              0.0
+            ],
+            [
+              2.6010729063839478e-05,
+              0.0
+            ],
+            [
+              6.21471159980194e-05,
+              0.0
+            ],
+            [
+              0.0001553558000505794,
+              0.0
+            ],
+            [
+              0.00041817041914366497,
+              0.0
+            ],
+            [
+              0.0020841805726833054,
+              0.0
+            ],
+            [
+              0.026701206190385553,
+              0.05309734513274336
+            ],
+            [
+              0.6494250721817065,
+              0.5929203539823009
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              954,
+              14,
+              1
+            ],
+            [
+              4,
+              70,
+              12
+            ],
+            [
+              0,
+              14,
+              59
+            ]
+          ],
+          "group_bootstrap_macro_f1_95ci": [
+            0.808389124552412,
+            0.896198848495214
+          ],
+          "macro_f1_delta_vs_tfidf_95ci": [
+            -0.08442562003653224,
+            0.00837320431037774
+          ]
+        },
+        "calibration_precision_target_met": true,
+        "imc_india": {
+          "all": {
+            "messages": 2438,
+            "template_groups": 1333,
+            "recall": 0.8310090237899918,
+            "template_weighted_recall": 0.7686400138987585
+          },
+          "explicit_upi_or_bhim_mentions": {
+            "messages": 9,
+            "template_groups": 8,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "heuristic_code_mixed": {
+            "messages": 110,
+            "template_groups": 82,
+            "recall": 0.7363636363636363,
+            "template_weighted_recall": 0.7195121951219512
+          },
+          "language/": {
+            "messages": 1,
+            "template_groups": 1,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/English": {
+            "messages": 2261,
+            "template_groups": 1189,
+            "recall": 0.8500663423264042,
+            "template_weighted_recall": 0.7936056673902817
+          },
+          "language/French": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Hindi": {
+            "messages": 156,
+            "template_groups": 127,
+            "recall": 0.5961538461538461,
+            "template_weighted_recall": 0.5669291338582677
+          },
+          "language/Kannada": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/Spanish": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/Unknown": {
+            "messages": 6,
+            "template_groups": 5,
+            "recall": 0.3333333333333333,
+            "template_weighted_recall": 0.4
+          },
+          "language/unknown": {
+            "messages": 8,
+            "template_groups": 8,
+            "recall": 0.75,
+            "template_weighted_recall": 0.75
+          },
+          "script/latin_and_devanagari": {
+            "messages": 100,
+            "template_groups": 73,
+            "recall": 0.75,
+            "template_weighted_recall": 0.7397260273972602
+          },
+          "subtype/banking": {
+            "messages": 1572,
+            "template_groups": 737,
+            "recall": 0.8861323155216285,
+            "template_weighted_recall": 0.845238575462456
+          },
+          "subtype/delivery": {
+            "messages": 19,
+            "template_groups": 18,
+            "recall": 0.5789473684210527,
+            "template_weighted_recall": 0.5833333333333334
+          },
+          "subtype/government": {
+            "messages": 99,
+            "template_groups": 49,
+            "recall": 0.7575757575757576,
+            "template_weighted_recall": 0.632069970845481
+          },
+          "subtype/others": {
+            "messages": 451,
+            "template_groups": 311,
+            "recall": 0.6541019955654102,
+            "template_weighted_recall": 0.5756520185780636
+          },
+          "subtype/telecom": {
+            "messages": 293,
+            "template_groups": 231,
+            "recall": 0.8600682593856656,
+            "template_weighted_recall": 0.8354978354978355
           },
           "subtype/wrong number": {
             "messages": 4,
@@ -1037,6 +1630,10 @@
           "group_bootstrap_macro_f1_95ci": [
             0.8720811891576185,
             0.9403023213238741
+          ],
+          "macro_f1_delta_vs_tfidf_95ci": [
+            -0.01073772404609444,
+            0.0372116114736037
           ]
         },
         "calibration_precision_target_met": true,
@@ -1053,6 +1650,12 @@
             "template_groups": 8,
             "recall": 0.7777777777777778,
             "template_weighted_recall": 0.75
+          },
+          "heuristic_code_mixed": {
+            "messages": 110,
+            "template_groups": 82,
+            "recall": 0.16363636363636364,
+            "template_weighted_recall": 0.10975609756097561
           },
           "language/": {
             "messages": 1,
@@ -1102,6 +1705,12 @@
             "recall": 0.0,
             "template_weighted_recall": 0.0
           },
+          "script/latin_and_devanagari": {
+            "messages": 100,
+            "template_groups": 73,
+            "recall": 0.13,
+            "template_weighted_recall": 0.0684931506849315
+          },
           "subtype/banking": {
             "messages": 1572,
             "template_groups": 737,
@@ -1139,6 +1748,214 @@
             "template_weighted_recall": 0.0
           }
         }
+      },
+      "hybrid_muril": {
+        "mendeley": {
+          "accuracy": 0.976063829787234,
+          "macro_f1": 0.9092038711246134,
+          "classes": {
+            "ham": {
+              "precision": 0.9907692307692307,
+              "recall": 0.9969040247678018,
+              "f1-score": 0.9938271604938271,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.875,
+              "recall": 0.813953488372093,
+              "f1-score": 0.8433734939759037,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.8904109589041096,
+              "recall": 0.8904109589041096,
+              "f1-score": 0.8904109589041096,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.43917600860234235,
+          "smishing_average_precision": 0.9556033035592072,
+          "smishing_brier": 0.010834594456830394,
+          "reliability_curve": [
+            [
+              0.00013145428577609501,
+              0.0
+            ],
+            [
+              0.00024467557523086205,
+              0.0
+            ],
+            [
+              0.000354774150168679,
+              0.0
+            ],
+            [
+              0.0005125171676323741,
+              0.0
+            ],
+            [
+              0.0007402726348914871,
+              0.0
+            ],
+            [
+              0.0011244660852901727,
+              0.0
+            ],
+            [
+              0.0019189360409144498,
+              0.0
+            ],
+            [
+              0.0041009008302642005,
+              0.0
+            ],
+            [
+              0.02605700729329541,
+              0.035398230088495575
+            ],
+            [
+              0.6479160944085793,
+              0.6106194690265486
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              966,
+              2,
+              1
+            ],
+            [
+              9,
+              70,
+              7
+            ],
+            [
+              0,
+              8,
+              65
+            ]
+          ],
+          "group_bootstrap_macro_f1_95ci": [
+            0.8697522646134329,
+            0.9412610536564204
+          ],
+          "macro_f1_delta_vs_tfidf_95ci": [
+            -0.0068192023242663055,
+            0.03304467694406636
+          ]
+        },
+        "calibration_precision_target_met": true,
+        "semantic_weight": 0.4,
+        "imc_india": {
+          "all": {
+            "messages": 2438,
+            "template_groups": 1333,
+            "recall": 0.8330598851517638,
+            "template_weighted_recall": 0.7410225644771431
+          },
+          "explicit_upi_or_bhim_mentions": {
+            "messages": 9,
+            "template_groups": 8,
+            "recall": 0.8888888888888888,
+            "template_weighted_recall": 0.875
+          },
+          "heuristic_code_mixed": {
+            "messages": 110,
+            "template_groups": 82,
+            "recall": 0.3181818181818182,
+            "template_weighted_recall": 0.24085365853658536
+          },
+          "language/": {
+            "messages": 1,
+            "template_groups": 1,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/English": {
+            "messages": 2261,
+            "template_groups": 1189,
+            "recall": 0.8783724015922159,
+            "template_weighted_recall": 0.8065879549604976
+          },
+          "language/French": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Hindi": {
+            "messages": 156,
+            "template_groups": 127,
+            "recall": 0.2692307692307692,
+            "template_weighted_recall": 0.21850393700787402
+          },
+          "language/Kannada": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/Spanish": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/Unknown": {
+            "messages": 6,
+            "template_groups": 5,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/unknown": {
+            "messages": 8,
+            "template_groups": 8,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "script/latin_and_devanagari": {
+            "messages": 100,
+            "template_groups": 73,
+            "recall": 0.29,
+            "template_weighted_recall": 0.20205479452054795
+          },
+          "subtype/banking": {
+            "messages": 1572,
+            "template_groups": 737,
+            "recall": 0.9147582697201018,
+            "template_weighted_recall": 0.8571810369639407
+          },
+          "subtype/delivery": {
+            "messages": 19,
+            "template_groups": 18,
+            "recall": 0.5263157894736842,
+            "template_weighted_recall": 0.5555555555555556
+          },
+          "subtype/government": {
+            "messages": 99,
+            "template_groups": 49,
+            "recall": 0.5959595959595959,
+            "template_weighted_recall": 0.35714285714285715
+          },
+          "subtype/others": {
+            "messages": 451,
+            "template_groups": 311,
+            "recall": 0.6363636363636364,
+            "template_weighted_recall": 0.5133529832082887
+          },
+          "subtype/telecom": {
+            "messages": 293,
+            "template_groups": 231,
+            "recall": 0.8088737201365188,
+            "template_weighted_recall": 0.7748917748917749
+          },
+          "subtype/wrong number": {
+            "messages": 4,
+            "template_groups": 4,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          }
+        }
       }
     }
   },
@@ -1162,6 +1979,12 @@
             "template_groups": 5,
             "recall": 0.6666666666666666,
             "template_weighted_recall": 0.6
+          },
+          "heuristic_code_mixed": {
+            "messages": 39,
+            "template_groups": 31,
+            "recall": 0.1794871794871795,
+            "template_weighted_recall": 0.1935483870967742
           },
           "language/English": {
             "messages": 817,
@@ -1198,6 +2021,12 @@
             "template_groups": 4,
             "recall": 0.0,
             "template_weighted_recall": 0.0
+          },
+          "script/latin_and_devanagari": {
+            "messages": 33,
+            "template_groups": 26,
+            "recall": 0.06060606060606061,
+            "template_weighted_recall": 0.07692307692307693
           },
           "subtype/banking": {
             "messages": 571,
@@ -1249,6 +2078,12 @@
             "recall": 1.0,
             "template_weighted_recall": 1.0
           },
+          "heuristic_code_mixed": {
+            "messages": 39,
+            "template_groups": 31,
+            "recall": 0.8974358974358975,
+            "template_weighted_recall": 0.8709677419354839
+          },
           "language/English": {
             "messages": 817,
             "template_groups": 476,
@@ -1284,6 +2119,12 @@
             "template_groups": 4,
             "recall": 0.0,
             "template_weighted_recall": 0.0
+          },
+          "script/latin_and_devanagari": {
+            "messages": 33,
+            "template_groups": 26,
+            "recall": 0.8787878787878788,
+            "template_weighted_recall": 0.8461538461538461
           },
           "subtype/banking": {
             "messages": 571,
@@ -1424,6 +2265,12 @@
             "recall": 0.8333333333333334,
             "template_weighted_recall": 0.8
           },
+          "heuristic_code_mixed": {
+            "messages": 39,
+            "template_groups": 31,
+            "recall": 0.717948717948718,
+            "template_weighted_recall": 0.6451612903225806
+          },
           "language/English": {
             "messages": 817,
             "template_groups": 476,
@@ -1459,6 +2306,12 @@
             "template_groups": 4,
             "recall": 1.0,
             "template_weighted_recall": 1.0
+          },
+          "script/latin_and_devanagari": {
+            "messages": 33,
+            "template_groups": 26,
+            "recall": 0.696969696969697,
+            "template_weighted_recall": 0.6153846153846154
           },
           "subtype/banking": {
             "messages": 571,
@@ -1510,6 +2363,12 @@
             "recall": 1.0,
             "template_weighted_recall": 1.0
           },
+          "heuristic_code_mixed": {
+            "messages": 39,
+            "template_groups": 31,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
           "language/English": {
             "messages": 817,
             "template_groups": 476,
@@ -1543,6 +2402,12 @@
           "language/unknown": {
             "messages": 4,
             "template_groups": 4,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "script/latin_and_devanagari": {
+            "messages": 33,
+            "template_groups": 26,
             "recall": 1.0,
             "template_weighted_recall": 1.0
           },
@@ -1671,6 +2536,291 @@
         },
         "calibration_precision_target_met": true
       },
+      "muril": {
+        "zero_shot_recall": {
+          "all": {
+            "messages": 882,
+            "template_groups": 530,
+            "recall": 0.7959183673469388,
+            "template_weighted_recall": 0.7681603773584905
+          },
+          "explicit_upi_or_bhim_mentions": {
+            "messages": 6,
+            "template_groups": 5,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "heuristic_code_mixed": {
+            "messages": 39,
+            "template_groups": 31,
+            "recall": 0.7948717948717948,
+            "template_weighted_recall": 0.7419354838709677
+          },
+          "language/English": {
+            "messages": 817,
+            "template_groups": 476,
+            "recall": 0.806609547123623,
+            "template_weighted_recall": 0.7817752100840336
+          },
+          "language/French": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Hindi": {
+            "messages": 56,
+            "template_groups": 47,
+            "recall": 0.6428571428571429,
+            "template_weighted_recall": 0.6170212765957447
+          },
+          "language/Spanish": {
+            "messages": 1,
+            "template_groups": 1,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/Unknown": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.5,
+            "template_weighted_recall": 0.5
+          },
+          "language/unknown": {
+            "messages": 4,
+            "template_groups": 4,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "script/latin_and_devanagari": {
+            "messages": 33,
+            "template_groups": 26,
+            "recall": 0.7878787878787878,
+            "template_weighted_recall": 0.7307692307692307
+          },
+          "subtype/banking": {
+            "messages": 571,
+            "template_groups": 294,
+            "recall": 0.851138353765324,
+            "template_weighted_recall": 0.8246598639455782
+          },
+          "subtype/delivery": {
+            "messages": 8,
+            "template_groups": 8,
+            "recall": 0.5,
+            "template_weighted_recall": 0.5
+          },
+          "subtype/government": {
+            "messages": 26,
+            "template_groups": 19,
+            "recall": 0.7307692307692307,
+            "template_weighted_recall": 0.6842105263157895
+          },
+          "subtype/others": {
+            "messages": 160,
+            "template_groups": 125,
+            "recall": 0.5625,
+            "template_weighted_recall": 0.5803333333333333
+          },
+          "subtype/telecom": {
+            "messages": 115,
+            "template_groups": 88,
+            "recall": 0.8956521739130435,
+            "template_weighted_recall": 0.8863636363636364
+          },
+          "subtype/wrong number": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          }
+        },
+        "adapted_recall": {
+          "all": {
+            "messages": 882,
+            "template_groups": 530,
+            "recall": 0.9682539682539683,
+            "template_weighted_recall": 0.9629559748427673
+          },
+          "explicit_upi_or_bhim_mentions": {
+            "messages": 6,
+            "template_groups": 5,
+            "recall": 0.8333333333333334,
+            "template_weighted_recall": 0.8
+          },
+          "heuristic_code_mixed": {
+            "messages": 39,
+            "template_groups": 31,
+            "recall": 0.9487179487179487,
+            "template_weighted_recall": 0.9354838709677419
+          },
+          "language/English": {
+            "messages": 817,
+            "template_groups": 476,
+            "recall": 0.9694002447980417,
+            "template_weighted_recall": 0.9650560224089636
+          },
+          "language/French": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Hindi": {
+            "messages": 56,
+            "template_groups": 47,
+            "recall": 0.9464285714285714,
+            "template_weighted_recall": 0.9361702127659575
+          },
+          "language/Spanish": {
+            "messages": 1,
+            "template_groups": 1,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Unknown": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/unknown": {
+            "messages": 4,
+            "template_groups": 4,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "script/latin_and_devanagari": {
+            "messages": 33,
+            "template_groups": 26,
+            "recall": 0.9393939393939394,
+            "template_weighted_recall": 0.9230769230769231
+          },
+          "subtype/banking": {
+            "messages": 571,
+            "template_groups": 294,
+            "recall": 0.989492119089317,
+            "template_weighted_recall": 0.9795918367346939
+          },
+          "subtype/delivery": {
+            "messages": 8,
+            "template_groups": 8,
+            "recall": 0.875,
+            "template_weighted_recall": 0.875
+          },
+          "subtype/government": {
+            "messages": 26,
+            "template_groups": 19,
+            "recall": 0.8846153846153846,
+            "template_weighted_recall": 0.868421052631579
+          },
+          "subtype/others": {
+            "messages": 160,
+            "template_groups": 125,
+            "recall": 0.8875,
+            "template_weighted_recall": 0.9189333333333334
+          },
+          "subtype/telecom": {
+            "messages": 115,
+            "template_groups": 88,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "subtype/wrong number": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          }
+        },
+        "adapted_mendeley": {
+          "accuracy": 0.9592198581560284,
+          "macro_f1": 0.8531388354479064,
+          "classes": {
+            "ham": {
+              "precision": 0.9947807933194155,
+              "recall": 0.9834881320949432,
+              "f1-score": 0.9891022314478464,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.7115384615384616,
+              "recall": 0.8604651162790697,
+              "f1-score": 0.7789473684210526,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.8333333333333334,
+              "recall": 0.7534246575342466,
+              "f1-score": 0.7913669064748201,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.5609100179870902,
+          "smishing_average_precision": 0.8505912805433755,
+          "smishing_brier": 0.019904685895272972,
+          "reliability_curve": [
+            [
+              1.4747161464546695e-05,
+              0.0
+            ],
+            [
+              5.860006463727378e-05,
+              0.0
+            ],
+            [
+              0.00012441676046867777,
+              0.0
+            ],
+            [
+              0.0002483868113526355,
+              0.0
+            ],
+            [
+              0.0005424458284285878,
+              0.0
+            ],
+            [
+              0.0011331511053016882,
+              0.0
+            ],
+            [
+              0.002453383113393327,
+              0.0
+            ],
+            [
+              0.0076250112194596485,
+              0.0
+            ],
+            [
+              0.040245563319540385,
+              0.061946902654867256
+            ],
+            [
+              0.6375305243072018,
+              0.584070796460177
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              953,
+              12,
+              4
+            ],
+            [
+              5,
+              74,
+              7
+            ],
+            [
+              0,
+              18,
+              55
+            ]
+          ]
+        },
+        "calibration_precision_target_met": true
+      },
       "hybrid_xlmr": {
         "zero_shot_recall": {
           "all": {
@@ -1684,6 +2834,12 @@
             "template_groups": 5,
             "recall": 0.8333333333333334,
             "template_weighted_recall": 0.8
+          },
+          "heuristic_code_mixed": {
+            "messages": 39,
+            "template_groups": 31,
+            "recall": 0.1794871794871795,
+            "template_weighted_recall": 0.1935483870967742
           },
           "language/English": {
             "messages": 817,
@@ -1720,6 +2876,12 @@
             "template_groups": 4,
             "recall": 0.0,
             "template_weighted_recall": 0.0
+          },
+          "script/latin_and_devanagari": {
+            "messages": 33,
+            "template_groups": 26,
+            "recall": 0.06060606060606061,
+            "template_weighted_recall": 0.07692307692307693
           },
           "subtype/banking": {
             "messages": 571,
@@ -1771,6 +2933,12 @@
             "recall": 1.0,
             "template_weighted_recall": 1.0
           },
+          "heuristic_code_mixed": {
+            "messages": 39,
+            "template_groups": 31,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
           "language/English": {
             "messages": 817,
             "template_groups": 476,
@@ -1804,6 +2972,12 @@
           "language/unknown": {
             "messages": 4,
             "template_groups": 4,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "script/latin_and_devanagari": {
+            "messages": 33,
+            "template_groups": 26,
             "recall": 1.0,
             "template_weighted_recall": 1.0
           },
@@ -1922,6 +3096,291 @@
               8,
               70,
               8
+            ],
+            [
+              0,
+              10,
+              63
+            ]
+          ]
+        },
+        "calibration_precision_target_met": true
+      },
+      "hybrid_muril": {
+        "zero_shot_recall": {
+          "all": {
+            "messages": 882,
+            "template_groups": 530,
+            "recall": 0.8321995464852607,
+            "template_weighted_recall": 0.7555974842767296
+          },
+          "explicit_upi_or_bhim_mentions": {
+            "messages": 6,
+            "template_groups": 5,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "heuristic_code_mixed": {
+            "messages": 39,
+            "template_groups": 31,
+            "recall": 0.41025641025641024,
+            "template_weighted_recall": 0.3225806451612903
+          },
+          "language/English": {
+            "messages": 817,
+            "template_groups": 476,
+            "recall": 0.8751529987760098,
+            "template_weighted_recall": 0.8140056022408965
+          },
+          "language/French": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Hindi": {
+            "messages": 56,
+            "template_groups": 47,
+            "recall": 0.30357142857142855,
+            "template_weighted_recall": 0.2553191489361702
+          },
+          "language/Spanish": {
+            "messages": 1,
+            "template_groups": 1,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/Unknown": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/unknown": {
+            "messages": 4,
+            "template_groups": 4,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "script/latin_and_devanagari": {
+            "messages": 33,
+            "template_groups": 26,
+            "recall": 0.3333333333333333,
+            "template_weighted_recall": 0.23076923076923078
+          },
+          "subtype/banking": {
+            "messages": 571,
+            "template_groups": 294,
+            "recall": 0.9176882661996497,
+            "template_weighted_recall": 0.8747165532879819
+          },
+          "subtype/delivery": {
+            "messages": 8,
+            "template_groups": 8,
+            "recall": 0.5,
+            "template_weighted_recall": 0.5
+          },
+          "subtype/government": {
+            "messages": 26,
+            "template_groups": 19,
+            "recall": 0.5,
+            "template_weighted_recall": 0.42105263157894735
+          },
+          "subtype/others": {
+            "messages": 160,
+            "template_groups": 125,
+            "recall": 0.61875,
+            "template_weighted_recall": 0.5293333333333332
+          },
+          "subtype/telecom": {
+            "messages": 115,
+            "template_groups": 88,
+            "recall": 0.8173913043478261,
+            "template_weighted_recall": 0.7840909090909091
+          },
+          "subtype/wrong number": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          }
+        },
+        "adapted_recall": {
+          "all": {
+            "messages": 882,
+            "template_groups": 530,
+            "recall": 0.9886621315192744,
+            "template_weighted_recall": 0.9811320754716981
+          },
+          "explicit_upi_or_bhim_mentions": {
+            "messages": 6,
+            "template_groups": 5,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "heuristic_code_mixed": {
+            "messages": 39,
+            "template_groups": 31,
+            "recall": 0.9743589743589743,
+            "template_weighted_recall": 0.967741935483871
+          },
+          "language/English": {
+            "messages": 817,
+            "template_groups": 476,
+            "recall": 0.9902080783353733,
+            "template_weighted_recall": 0.9831932773109243
+          },
+          "language/French": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Hindi": {
+            "messages": 56,
+            "template_groups": 47,
+            "recall": 0.9642857142857143,
+            "template_weighted_recall": 0.9574468085106383
+          },
+          "language/Spanish": {
+            "messages": 1,
+            "template_groups": 1,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Unknown": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/unknown": {
+            "messages": 4,
+            "template_groups": 4,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "script/latin_and_devanagari": {
+            "messages": 33,
+            "template_groups": 26,
+            "recall": 0.9696969696969697,
+            "template_weighted_recall": 0.9615384615384616
+          },
+          "subtype/banking": {
+            "messages": 571,
+            "template_groups": 294,
+            "recall": 0.9982486865148862,
+            "template_weighted_recall": 0.9965986394557823
+          },
+          "subtype/delivery": {
+            "messages": 8,
+            "template_groups": 8,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "subtype/government": {
+            "messages": 26,
+            "template_groups": 19,
+            "recall": 0.9230769230769231,
+            "template_weighted_recall": 0.8947368421052632
+          },
+          "subtype/others": {
+            "messages": 160,
+            "template_groups": 125,
+            "recall": 0.95625,
+            "template_weighted_recall": 0.944
+          },
+          "subtype/telecom": {
+            "messages": 115,
+            "template_groups": 88,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "subtype/wrong number": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          }
+        },
+        "adapted_mendeley": {
+          "accuracy": 0.975177304964539,
+          "macro_f1": 0.905527039940571,
+          "classes": {
+            "ham": {
+              "precision": 0.9927909371781668,
+              "recall": 0.9948400412796697,
+              "f1-score": 0.9938144329896907,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.8588235294117647,
+              "recall": 0.8488372093023255,
+              "f1-score": 0.8538011695906432,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.875,
+              "recall": 0.863013698630137,
+              "f1-score": 0.8689655172413793,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.37195799262307905,
+          "smishing_average_precision": 0.9331739514427617,
+          "smishing_brier": 0.012964004502482303,
+          "reliability_curve": [
+            [
+              0.00032733418596537497,
+              0.0
+            ],
+            [
+              0.0007213705930495373,
+              0.0
+            ],
+            [
+              0.0010981948637355395,
+              0.0
+            ],
+            [
+              0.0015483100936362103,
+              0.0
+            ],
+            [
+              0.00217652621110908,
+              0.0
+            ],
+            [
+              0.003304007544720637,
+              0.0
+            ],
+            [
+              0.005648520763322318,
+              0.0
+            ],
+            [
+              0.010680824375240408,
+              0.008849557522123894
+            ],
+            [
+              0.0430325851925882,
+              0.02654867256637168
+            ],
+            [
+              0.6267903807205636,
+              0.6106194690265486
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              964,
+              2,
+              3
+            ],
+            [
+              7,
+              73,
+              6
             ],
             [
               0,

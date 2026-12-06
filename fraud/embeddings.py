@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 
 import numpy as np
 import torch
@@ -63,7 +64,13 @@ def main():
     encoder = MessageEncoder(args.model, args.checkpoint)
     features = encoder.transform([row["text"] for row in data], progress=True)
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    np.savez(args.output, embeddings=features, dataset=hashlib.sha256(raw).hexdigest(), model=args.model)
+    with NamedTemporaryFile(dir=args.output.parent, suffix=".npz", delete=False) as temporary:
+        staging = Path(temporary.name)
+    try:
+        np.savez(staging, embeddings=features, dataset=hashlib.sha256(raw).hexdigest(), model=args.model)
+        staging.replace(args.output)
+    finally:
+        staging.unlink(missing_ok=True)
 
 
 if __name__ == "__main__":
