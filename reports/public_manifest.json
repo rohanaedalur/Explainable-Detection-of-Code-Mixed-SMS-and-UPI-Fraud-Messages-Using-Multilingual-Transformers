@@ -1,0 +1,46 @@
+{
+  "group_similarity": 0.85,
+  "omitted": {
+    "exact_main_duplicates": 168,
+    "external_overlap_rows": 1,
+    "conflicting_main_rows": 138,
+    "external_rows_in_conflicting_group": 0,
+    "exact_external_duplicates": 1357
+  },
+  "splits": {
+    "train": {
+      "messages": 3408,
+      "template_groups": 3220,
+      "classes": {
+        "ham": 2909,
+        "smishing": 261,
+        "spam": 238
+      }
+    },
+    "calibration": {
+      "messages": 1129,
+      "template_groups": 1074,
+      "classes": {
+        "ham": 955,
+        "smishing": 91,
+        "spam": 83
+      }
+    },
+    "test": {
+      "messages": 1128,
+      "template_groups": 1072,
+      "classes": {
+        "smishing": 73,
+        "ham": 969,
+        "spam": 86
+      }
+    },
+    "external": {
+      "messages": 2438,
+      "template_groups": 1333,
+      "classes": {
+        "smishing": 2438
+      }
+    }
+  }
+}

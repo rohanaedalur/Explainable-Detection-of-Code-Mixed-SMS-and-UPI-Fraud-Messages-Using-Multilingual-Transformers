@@ -11,6 +11,22 @@ ADVICE = {
 }
 
 
+def word_evidence(text, index, classes, predict_probabilities):
+    spans = []
+    if len(text.split()) >= 2:
+        lime = LimeTextExplainer(class_names=list(classes), split_expression=r"\s+",
+                                 bow=False, random_state=42)
+        explanation = lime.explain_instance(text, predict_probabilities,
+                                            labels=(index,), num_features=8, num_samples=64)
+        words = explanation.domain_mapper.indexed_string
+        for feature, weight in explanation.local_exp[index]:
+            if weight > 0:
+                start = int(words.string_position(feature)[0])
+                word = words.word(feature)
+                spans.append({"text": word, "start": start, "end": start + len(word), "weight": float(weight)})
+    return spans
+
+
 def analyze(detector, raw, explain=True):
     text = prepare(raw)
     if not text:
@@ -20,18 +36,7 @@ def analyze(detector, raw, explain=True):
     label = STATUS[index]
     tactics = sorted(((name, float(score)) for name, score in zip(TACTICS, tactic_probabilities[0])
                       if score >= 0.5 and index != 0), key=lambda item: -item[1])
-    spans = []
-    if explain and len(text.split()) >= 2:
-        lime = LimeTextExplainer(class_names=list(STATUS), split_expression=r"\s+",
-                                 bow=False, random_state=42)
-        explanation = lime.explain_instance(text, lambda batch: detector.predict(batch)[0],
-                                            labels=(index,), num_features=8, num_samples=64)
-        words = explanation.domain_mapper.indexed_string
-        for feature, weight in explanation.local_exp[index]:
-            if weight > 0:
-                start = int(words.string_position(feature)[0])
-                word = words.word(feature)
-                spans.append({"text": word, "start": start, "end": start + len(word), "weight": float(weight)})
+    spans = word_evidence(text, index, STATUS, lambda batch: detector.predict(batch)[0]) if explain else []
     effects = detector.feature_effects(text, index, float(status[0, index])) if explain else []
     cues = [name for name, present in zip(FEATURES, security_features(text)) if present]
     message = f"The model assigned the {label} label."

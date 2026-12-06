@@ -2,6 +2,40 @@
 
 This research prototype classifies SMS and payment-related messages as legitimate, suspicious, or fraudulent. It also estimates the probability of fraud, predicts one or more fraud tactics, and explains its decision with highlighted words and structured security signals.
 
+## Public SMS benchmark
+
+The primary benchmark trains from published messages and uses the original **ham**, **spam**, and **smishing** labels. It evaluates a character/word TF-IDF classifier, frozen MuRIL and XLM-R with trained scoring heads, and calibrated lexical–transformer ensembles. It uses roughly 600, 1,800, and 3,408 training messages and one fixed holdout of 1,128 messages from 1,072 template groups.
+
+The Mendeley corpus supplies the three-way benchmark. A disjoint India-linked subset of the ACM IMC 2025 dataset supplies out-of-source positive examples. The IMC subset tests smishing recall. Its labels do not cover benign traffic, a complete UPI taxonomy, or code-mixed language annotations. A separate adaptation experiment adds India-linked training campaigns and measures transfer on a disjoint campaign holdout.
+
+See [Public benchmark results](reports/PUBLIC_RESULTS.md) for the learning curve, false positives, and transfer results.
+
+```sh
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python -m fraud.public_data --cache artifacts/public
+python -m fraud.embeddings --model xlmr --data artifacts/public/benchmark.json --output artifacts/public/xlmr.npz
+python -m fraud.embeddings --model muril --data artifacts/public/benchmark.json --output artifacts/public/muril.npz
+python -m fraud.public_benchmark --data artifacts/public/benchmark.json \
+  --embedding artifacts/public/xlmr.npz --embedding artifacts/public/muril.npz \
+  --report reports/public_benchmark.json --artifact artifacts/public/heads.joblib
+python -m pytest -q
+```
+
+The public benchmark API offers the three corpus labels with LIME highlights and calibrated smishing scores. Set `FRAUD_PUBLIC_VARIANT=india` for the India-adapted model. Select a fitted profile with `FRAUD_PUBLIC_PROFILE`. Use `FRAUD_PUBLIC_CHECKPOINT` for a local pretrained encoder, and load only a trusted, locally produced head artifact.
+
+```sh
+FRAUD_PUBLIC_ARTIFACT=artifacts/public/heads.joblib FRAUD_PUBLIC_PROFILE=hybrid_xlmr \
+  uvicorn fraud.api:app --host 127.0.0.1 --port 8000 --no-access-log
+```
+
+See [Mishra and Soni (2022)](https://doi.org/10.17632/f45bkkt8pr.1) and [Agarwal et al. (2025)](https://doi.org/10.1145/3730567.3764431) for corpus provenance. Both sources are licensed CC BY 4.0. The downloader pins source revisions and SHA-256 digests. Keep message caches and trained heads under the Git-ignored `artifacts/` directory.
+
+## Original tactic-label prototype
+
+The following sections document the original three-status, eight-tactic prototype. Its synthetic examples are retained as a reproducible demonstration of the tactic head. The public corpus cannot validate those eight tactic labels.
+
 ## Design
 
 1. Normalize Unicode and mask common identifiers before tokenization. URL placeholders preserve the presence of a link. All scoring is local and the service does not visit message links.

@@ -1,0 +1,1937 @@
+{
+  "600": {
+    "training_messages": 602,
+    "training_classes": {
+      "ham": 512,
+      "smishing": 48,
+      "spam": 42
+    },
+    "training_template_groups": 569,
+    "models": {
+      "tfidf": {
+        "mendeley": {
+          "accuracy": 0.9468085106382979,
+          "macro_f1": 0.8066241750452278,
+          "classes": {
+            "ham": {
+              "precision": 0.9612711022840119,
+              "recall": 0.9989680082559339,
+              "f1-score": 0.979757085020243,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.75,
+              "recall": 0.5930232558139535,
+              "f1-score": 0.6623376623376623,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.9245283018867925,
+              "recall": 0.6712328767123288,
+              "f1-score": 0.7777777777777778,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.7458320179211944,
+          "smishing_average_precision": 0.911670260684245,
+          "smishing_brier": 0.01741197774284639,
+          "reliability_curve": [
+            [
+              0.0011971446850590412,
+              0.0
+            ],
+            [
+              0.0019123318699846177,
+              0.0
+            ],
+            [
+              0.0024872037287421564,
+              0.0
+            ],
+            [
+              0.0031724721395092444,
+              0.0
+            ],
+            [
+              0.004041239520783723,
+              0.0
+            ],
+            [
+              0.005261033172302715,
+              0.0
+            ],
+            [
+              0.007383050508284726,
+              0.0
+            ],
+            [
+              0.011664471319477766,
+              0.0
+            ],
+            [
+              0.04023812442626001,
+              0.02654867256637168
+            ],
+            [
+              0.6434182063583016,
+              0.6194690265486725
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              968,
+              1,
+              0
+            ],
+            [
+              31,
+              51,
+              4
+            ],
+            [
+              8,
+              16,
+              49
+            ]
+          ]
+        },
+        "calibration_precision_target_met": true
+      },
+      "xlmr": {
+        "mendeley": {
+          "accuracy": 0.9441489361702128,
+          "macro_f1": 0.769602145399725,
+          "classes": {
+            "ham": {
+              "precision": 0.9846153846153847,
+              "recall": 0.9907120743034056,
+              "f1-score": 0.9876543209876543,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.6120689655172413,
+              "recall": 0.8255813953488372,
+              "f1-score": 0.7029702970297029,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.918918918918919,
+              "recall": 0.4657534246575342,
+              "f1-score": 0.6181818181818182,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.8581275655438082,
+          "smishing_average_precision": 0.8378342422595523,
+          "smishing_brier": 0.02303400753773141,
+          "reliability_curve": [
+            [
+              7.25479514572274e-05,
+              0.0
+            ],
+            [
+              0.0003300621638336882,
+              0.0
+            ],
+            [
+              0.0007780190469101272,
+              0.0
+            ],
+            [
+              0.0013617110735273125,
+              0.0
+            ],
+            [
+              0.002369669200002443,
+              0.0
+            ],
+            [
+              0.004203922885045896,
+              0.0
+            ],
+            [
+              0.008351664695630385,
+              0.0
+            ],
+            [
+              0.017763362309703358,
+              0.0
+            ],
+            [
+              0.06752970661959874,
+              0.05309734513274336
+            ],
+            [
+              0.6854372895913886,
+              0.5929203539823009
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              960,
+              9,
+              0
+            ],
+            [
+              12,
+              71,
+              3
+            ],
+            [
+              3,
+              36,
+              34
+            ]
+          ]
+        },
+        "calibration_precision_target_met": true
+      },
+      "hybrid_xlmr": {
+        "mendeley": {
+          "accuracy": 0.9556737588652482,
+          "macro_f1": 0.8348402919670241,
+          "classes": {
+            "ham": {
+              "precision": 0.9767206477732794,
+              "recall": 0.9958720330237358,
+              "f1-score": 0.9862033725089423,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.759493670886076,
+              "recall": 0.6976744186046512,
+              "f1-score": 0.7272727272727273,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.8688524590163934,
+              "recall": 0.726027397260274,
+              "f1-score": 0.7910447761194029,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.650748817742056,
+          "smishing_average_precision": 0.8946733870035678,
+          "smishing_brier": 0.01874525961333429,
+          "reliability_curve": [
+            [
+              0.0007701141372690252,
+              0.0
+            ],
+            [
+              0.001324854766290222,
+              0.0
+            ],
+            [
+              0.0018717191788093402,
+              0.0
+            ],
+            [
+              0.0026420752761066703,
+              0.0
+            ],
+            [
+              0.003639547106498927,
+              0.0
+            ],
+            [
+              0.0056021546430081405,
+              0.0
+            ],
+            [
+              0.009000860681995166,
+              0.0
+            ],
+            [
+              0.01658534508685258,
+              0.0
+            ],
+            [
+              0.06206814440159563,
+              0.035398230088495575
+            ],
+            [
+              0.6611096703600838,
+              0.6106194690265486
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              965,
+              3,
+              1
+            ],
+            [
+              19,
+              60,
+              7
+            ],
+            [
+              4,
+              16,
+              53
+            ]
+          ]
+        },
+        "calibration_precision_target_met": true,
+        "semantic_weight": 0.65
+      }
+    }
+  },
+  "1800": {
+    "training_messages": 1800,
+    "training_classes": {
+      "ham": 1536,
+      "smishing": 138,
+      "spam": 126
+    },
+    "training_template_groups": 1713,
+    "models": {
+      "tfidf": {
+        "mendeley": {
+          "accuracy": 0.9601063829787234,
+          "macro_f1": 0.8443715841475216,
+          "classes": {
+            "ham": {
+              "precision": 0.979757085020243,
+              "recall": 0.9989680082559339,
+              "f1-score": 0.9892692897291773,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.7945205479452054,
+              "recall": 0.6744186046511628,
+              "f1-score": 0.7295597484276729,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.8507462686567164,
+              "recall": 0.7808219178082192,
+              "f1-score": 0.8142857142857143,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.7401659890787449,
+          "smishing_average_precision": 0.9315397169593872,
+          "smishing_brier": 0.014845322048153808,
+          "reliability_curve": [
+            [
+              0.00032955306123565284,
+              0.0
+            ],
+            [
+              0.0005998517936084182,
+              0.0
+            ],
+            [
+              0.000813017000167234,
+              0.0
+            ],
+            [
+              0.0011065673277612148,
+              0.0
+            ],
+            [
+              0.0015652750946781528,
+              0.0
+            ],
+            [
+              0.002197257279101958,
+              0.0
+            ],
+            [
+              0.0032824840745861667,
+              0.0
+            ],
+            [
+              0.005658094520498886,
+              0.0
+            ],
+            [
+              0.02252406309621124,
+              0.017699115044247787
+            ],
+            [
+              0.6926731734559322,
+              0.6283185840707964
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              968,
+              1,
+              0
+            ],
+            [
+              18,
+              58,
+              10
+            ],
+            [
+              2,
+              14,
+              57
+            ]
+          ]
+        },
+        "calibration_precision_target_met": true
+      },
+      "xlmr": {
+        "mendeley": {
+          "accuracy": 0.9627659574468085,
+          "macro_f1": 0.8607995516089373,
+          "classes": {
+            "ham": {
+              "precision": 0.9927461139896373,
+              "recall": 0.9886480908152735,
+              "f1-score": 0.9906928645294726,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.7553191489361702,
+              "recall": 0.8255813953488372,
+              "f1-score": 0.7888888888888889,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.8260869565217391,
+              "recall": 0.7808219178082192,
+              "f1-score": 0.8028169014084507,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.6374685226582197,
+          "smishing_average_precision": 0.8774227980394249,
+          "smishing_brier": 0.018965395458357546,
+          "reliability_curve": [
+            [
+              1.258409510229263e-06,
+              0.0
+            ],
+            [
+              1.09610658479249e-05,
+              0.0
+            ],
+            [
+              4.428405356356309e-05,
+              0.0
+            ],
+            [
+              0.00012998972103744276,
+              0.0
+            ],
+            [
+              0.0003061850296889984,
+              0.0
+            ],
+            [
+              0.000702617531445288,
+              0.0
+            ],
+            [
+              0.0019128001989446586,
+              0.0
+            ],
+            [
+              0.005623381215276723,
+              0.0
+            ],
+            [
+              0.03970040796277513,
+              0.035398230088495575
+            ],
+            [
+              0.6818553902253509,
+              0.6106194690265486
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              958,
+              9,
+              2
+            ],
+            [
+              5,
+              71,
+              10
+            ],
+            [
+              2,
+              14,
+              57
+            ]
+          ]
+        },
+        "calibration_precision_target_met": true
+      },
+      "hybrid_xlmr": {
+        "mendeley": {
+          "accuracy": 0.9609929078014184,
+          "macro_f1": 0.8527225229681314,
+          "classes": {
+            "ham": {
+              "precision": 0.9807106598984772,
+              "recall": 0.9969040247678018,
+              "f1-score": 0.9887410440122825,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.7710843373493976,
+              "recall": 0.7441860465116279,
+              "f1-score": 0.757396449704142,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.9,
+              "recall": 0.7397260273972602,
+              "f1-score": 0.8120300751879699,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.7691204348454215,
+          "smishing_average_precision": 0.9372933086422764,
+          "smishing_brier": 0.014344175599260166,
+          "reliability_curve": [
+            [
+              0.0002882337208853021,
+              0.0
+            ],
+            [
+              0.0004959976119997025,
+              0.0
+            ],
+            [
+              0.0007009749406712125,
+              0.0
+            ],
+            [
+              0.0009967256171112182,
+              0.0
+            ],
+            [
+              0.001430783762327884,
+              0.0
+            ],
+            [
+              0.002179929736202762,
+              0.0
+            ],
+            [
+              0.003503903121395937,
+              0.0
+            ],
+            [
+              0.0063610816237701885,
+              0.0
+            ],
+            [
+              0.033897015845697744,
+              0.02654867256637168
+            ],
+            [
+              0.6807412238637369,
+              0.6194690265486725
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              966,
+              3,
+              0
+            ],
+            [
+              16,
+              64,
+              6
+            ],
+            [
+              3,
+              16,
+              54
+            ]
+          ]
+        },
+        "calibration_precision_target_met": true,
+        "semantic_weight": 0.35000000000000003
+      }
+    }
+  },
+  "3408": {
+    "training_messages": 3408,
+    "training_classes": {
+      "ham": 2909,
+      "smishing": 261,
+      "spam": 238
+    },
+    "training_template_groups": 3220,
+    "models": {
+      "tfidf": {
+        "mendeley": {
+          "accuracy": 0.9698581560283688,
+          "macro_f1": 0.8954587278882463,
+          "classes": {
+            "ham": {
+              "precision": 0.9826883910386965,
+              "recall": 0.9958720330237358,
+              "f1-score": 0.9892362890825218,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.8571428571428571,
+              "recall": 0.7674418604651163,
+              "f1-score": 0.8098159509202454,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.9130434782608695,
+              "recall": 0.863013698630137,
+              "f1-score": 0.8873239436619719,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.6180059635517554,
+          "smishing_average_precision": 0.9546656131255703,
+          "smishing_brier": 0.010854038205117671,
+          "reliability_curve": [
+            [
+              0.00018601134453598614,
+              0.0
+            ],
+            [
+              0.0003488182890163538,
+              0.0
+            ],
+            [
+              0.0004946572850647899,
+              0.0
+            ],
+            [
+              0.0007009407353087528,
+              0.0
+            ],
+            [
+              0.000974644587952226,
+              0.0
+            ],
+            [
+              0.0013682773763346704,
+              0.0
+            ],
+            [
+              0.0021398052404831996,
+              0.0
+            ],
+            [
+              0.0037672554382739334,
+              0.0
+            ],
+            [
+              0.014204872664944263,
+              0.035398230088495575
+            ],
+            [
+              0.6617185260204701,
+              0.6106194690265486
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              965,
+              3,
+              1
+            ],
+            [
+              15,
+              66,
+              5
+            ],
+            [
+              2,
+              8,
+              63
+            ]
+          ],
+          "group_bootstrap_macro_f1_95ci": [
+            0.8544191422279114,
+            0.9276087282539618
+          ]
+        },
+        "calibration_precision_target_met": true,
+        "imc_india": {
+          "all": {
+            "messages": 2438,
+            "template_groups": 1333,
+            "recall": 0.7358490566037735,
+            "template_weighted_recall": 0.6455354103323339
+          },
+          "explicit_upi_or_bhim_mentions": {
+            "messages": 9,
+            "template_groups": 8,
+            "recall": 0.5555555555555556,
+            "template_weighted_recall": 0.5
+          },
+          "language/": {
+            "messages": 1,
+            "template_groups": 1,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/English": {
+            "messages": 2261,
+            "template_groups": 1189,
+            "recall": 0.7859354268022999,
+            "template_weighted_recall": 0.7118015435713493
+          },
+          "language/French": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Hindi": {
+            "messages": 156,
+            "template_groups": 127,
+            "recall": 0.08974358974358974,
+            "template_weighted_recall": 0.10236220472440945
+          },
+          "language/Kannada": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/Spanish": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/Unknown": {
+            "messages": 6,
+            "template_groups": 5,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/unknown": {
+            "messages": 8,
+            "template_groups": 8,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "subtype/banking": {
+            "messages": 1572,
+            "template_groups": 737,
+            "recall": 0.8263358778625954,
+            "template_weighted_recall": 0.7671717171717172
+          },
+          "subtype/delivery": {
+            "messages": 19,
+            "template_groups": 18,
+            "recall": 0.3684210526315789,
+            "template_weighted_recall": 0.3888888888888889
+          },
+          "subtype/government": {
+            "messages": 99,
+            "template_groups": 49,
+            "recall": 0.4444444444444444,
+            "template_weighted_recall": 0.2425655976676385
+          },
+          "subtype/others": {
+            "messages": 451,
+            "template_groups": 311,
+            "recall": 0.5099778270509978,
+            "template_weighted_recall": 0.4080832440157199
+          },
+          "subtype/telecom": {
+            "messages": 293,
+            "template_groups": 231,
+            "recall": 0.7303754266211604,
+            "template_weighted_recall": 0.6847041847041848
+          },
+          "subtype/wrong number": {
+            "messages": 4,
+            "template_groups": 4,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          }
+        }
+      },
+      "xlmr": {
+        "mendeley": {
+          "accuracy": 0.9671985815602837,
+          "macro_f1": 0.8711446209051447,
+          "classes": {
+            "ham": {
+              "precision": 0.9968847352024922,
+              "recall": 0.9907120743034056,
+              "f1-score": 0.9937888198757764,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.7906976744186046,
+              "recall": 0.7906976744186046,
+              "f1-score": 0.7906976744186046,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.7974683544303798,
+              "recall": 0.863013698630137,
+              "f1-score": 0.8289473684210527,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.47850028916967907,
+          "smishing_average_precision": 0.9077465867097789,
+          "smishing_brier": 0.017680318255256667,
+          "reliability_curve": [
+            [
+              6.163522964817614e-08,
+              0.0
+            ],
+            [
+              1.0191703565677543e-06,
+              0.0
+            ],
+            [
+              5.1213725112852135e-06,
+              0.0
+            ],
+            [
+              2.0517603412338908e-05,
+              0.0
+            ],
+            [
+              6.519250584513899e-05,
+              0.0
+            ],
+            [
+              0.00019162566478392784,
+              0.0
+            ],
+            [
+              0.0005819923905586489,
+              0.0
+            ],
+            [
+              0.002099695067215086,
+              0.0
+            ],
+            [
+              0.025194076474619794,
+              0.035398230088495575
+            ],
+            [
+              0.6994827558919132,
+              0.6106194690265486
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              960,
+              8,
+              1
+            ],
+            [
+              3,
+              68,
+              15
+            ],
+            [
+              0,
+              10,
+              63
+            ]
+          ],
+          "group_bootstrap_macro_f1_95ci": [
+            0.8265043804932488,
+            0.9162715723202041
+          ]
+        },
+        "calibration_precision_target_met": true,
+        "imc_india": {
+          "all": {
+            "messages": 2438,
+            "template_groups": 1333,
+            "recall": 0.8703855619360131,
+            "template_weighted_recall": 0.793146008464733
+          },
+          "explicit_upi_or_bhim_mentions": {
+            "messages": 9,
+            "template_groups": 8,
+            "recall": 0.8888888888888888,
+            "template_weighted_recall": 0.875
+          },
+          "language/": {
+            "messages": 1,
+            "template_groups": 1,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/English": {
+            "messages": 2261,
+            "template_groups": 1189,
+            "recall": 0.8982750995134896,
+            "template_weighted_recall": 0.8334008656715637
+          },
+          "language/French": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Hindi": {
+            "messages": 156,
+            "template_groups": 127,
+            "recall": 0.5128205128205128,
+            "template_weighted_recall": 0.4515748031496063
+          },
+          "language/Kannada": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/Spanish": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/Unknown": {
+            "messages": 6,
+            "template_groups": 5,
+            "recall": 0.16666666666666666,
+            "template_weighted_recall": 0.2
+          },
+          "language/unknown": {
+            "messages": 8,
+            "template_groups": 8,
+            "recall": 0.875,
+            "template_weighted_recall": 0.875
+          },
+          "subtype/banking": {
+            "messages": 1572,
+            "template_groups": 737,
+            "recall": 0.9440203562340967,
+            "template_weighted_recall": 0.8965061058344641
+          },
+          "subtype/delivery": {
+            "messages": 19,
+            "template_groups": 18,
+            "recall": 0.47368421052631576,
+            "template_weighted_recall": 0.5
+          },
+          "subtype/government": {
+            "messages": 99,
+            "template_groups": 49,
+            "recall": 0.7878787878787878,
+            "template_weighted_recall": 0.6244897959183674
+          },
+          "subtype/others": {
+            "messages": 451,
+            "template_groups": 311,
+            "recall": 0.6674057649667405,
+            "template_weighted_recall": 0.5759110396570204
+          },
+          "subtype/telecom": {
+            "messages": 293,
+            "template_groups": 231,
+            "recall": 0.8532423208191127,
+            "template_weighted_recall": 0.8225108225108225
+          },
+          "subtype/wrong number": {
+            "messages": 4,
+            "template_groups": 4,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          }
+        }
+      },
+      "hybrid_xlmr": {
+        "mendeley": {
+          "accuracy": 0.976063829787234,
+          "macro_f1": 0.9086986291632213,
+          "classes": {
+            "ham": {
+              "precision": 0.9897645854657113,
+              "recall": 0.9979360165118679,
+              "f1-score": 0.9938335046248715,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.875,
+              "recall": 0.813953488372093,
+              "f1-score": 0.8433734939759037,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.9014084507042254,
+              "recall": 0.8767123287671232,
+              "f1-score": 0.8888888888888888,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.5524648262303067,
+          "smishing_average_precision": 0.9461464545316834,
+          "smishing_brier": 0.011951774034309094,
+          "reliability_curve": [
+            [
+              0.00013326788542133343,
+              0.0
+            ],
+            [
+              0.00023470939219964688,
+              0.0
+            ],
+            [
+              0.0003458480707465063,
+              0.0
+            ],
+            [
+              0.0005126260364180341,
+              0.0
+            ],
+            [
+              0.0007304675327016432,
+              0.0
+            ],
+            [
+              0.0011208091312695108,
+              0.0
+            ],
+            [
+              0.0018954407269261948,
+              0.0
+            ],
+            [
+              0.0036015005654419104,
+              0.0
+            ],
+            [
+              0.021224484988150525,
+              0.02654867256637168
+            ],
+            [
+              0.6748919509199885,
+              0.6194690265486725
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              967,
+              1,
+              1
+            ],
+            [
+              10,
+              70,
+              6
+            ],
+            [
+              0,
+              9,
+              64
+            ]
+          ],
+          "group_bootstrap_macro_f1_95ci": [
+            0.8720811891576185,
+            0.9403023213238741
+          ]
+        },
+        "calibration_precision_target_met": true,
+        "semantic_weight": 0.45,
+        "imc_india": {
+          "all": {
+            "messages": 2438,
+            "template_groups": 1333,
+            "recall": 0.8035274815422477,
+            "template_weighted_recall": 0.7044020403996496
+          },
+          "explicit_upi_or_bhim_mentions": {
+            "messages": 9,
+            "template_groups": 8,
+            "recall": 0.7777777777777778,
+            "template_weighted_recall": 0.75
+          },
+          "language/": {
+            "messages": 1,
+            "template_groups": 1,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/English": {
+            "messages": 2261,
+            "template_groups": 1189,
+            "recall": 0.8553737284387439,
+            "template_weighted_recall": 0.7770966525254273
+          },
+          "language/French": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Hindi": {
+            "messages": 156,
+            "template_groups": 127,
+            "recall": 0.14102564102564102,
+            "template_weighted_recall": 0.11023622047244094
+          },
+          "language/Kannada": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/Spanish": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/Unknown": {
+            "messages": 6,
+            "template_groups": 5,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/unknown": {
+            "messages": 8,
+            "template_groups": 8,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "subtype/banking": {
+            "messages": 1572,
+            "template_groups": 737,
+            "recall": 0.9007633587786259,
+            "template_weighted_recall": 0.8375919986842647
+          },
+          "subtype/delivery": {
+            "messages": 19,
+            "template_groups": 18,
+            "recall": 0.3684210526315789,
+            "template_weighted_recall": 0.3888888888888889
+          },
+          "subtype/government": {
+            "messages": 99,
+            "template_groups": 49,
+            "recall": 0.48484848484848486,
+            "template_weighted_recall": 0.26472303206997083
+          },
+          "subtype/others": {
+            "messages": 451,
+            "template_groups": 311,
+            "recall": 0.5742793791574279,
+            "template_weighted_recall": 0.44906216505894964
+          },
+          "subtype/telecom": {
+            "messages": 293,
+            "template_groups": 231,
+            "recall": 0.7815699658703071,
+            "template_weighted_recall": 0.7402597402597403
+          },
+          "subtype/wrong number": {
+            "messages": 4,
+            "template_groups": 4,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          }
+        }
+      }
+    }
+  },
+  "india_adaptation": {
+    "training_messages": 4374,
+    "extra_training_messages": 966,
+    "extra_calibration_messages": 590,
+    "test_messages": 882,
+    "test_template_groups": 530,
+    "models": {
+      "tfidf": {
+        "zero_shot_recall": {
+          "all": {
+            "messages": 882,
+            "template_groups": 530,
+            "recall": 0.7528344671201814,
+            "template_weighted_recall": 0.6610062893081762
+          },
+          "explicit_upi_or_bhim_mentions": {
+            "messages": 6,
+            "template_groups": 5,
+            "recall": 0.6666666666666666,
+            "template_weighted_recall": 0.6
+          },
+          "language/English": {
+            "messages": 817,
+            "template_groups": 476,
+            "recall": 0.8004895960832313,
+            "template_weighted_recall": 0.7170868347338936
+          },
+          "language/French": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Hindi": {
+            "messages": 56,
+            "template_groups": 47,
+            "recall": 0.14285714285714285,
+            "template_weighted_recall": 0.1702127659574468
+          },
+          "language/Spanish": {
+            "messages": 1,
+            "template_groups": 1,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/Unknown": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/unknown": {
+            "messages": 4,
+            "template_groups": 4,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "subtype/banking": {
+            "messages": 571,
+            "template_groups": 294,
+            "recall": 0.8598949211908932,
+            "template_weighted_recall": 0.7936507936507936
+          },
+          "subtype/delivery": {
+            "messages": 8,
+            "template_groups": 8,
+            "recall": 0.375,
+            "template_weighted_recall": 0.375
+          },
+          "subtype/government": {
+            "messages": 26,
+            "template_groups": 19,
+            "recall": 0.19230769230769232,
+            "template_weighted_recall": 0.2631578947368421
+          },
+          "subtype/others": {
+            "messages": 160,
+            "template_groups": 125,
+            "recall": 0.50625,
+            "template_weighted_recall": 0.424
+          },
+          "subtype/telecom": {
+            "messages": 115,
+            "template_groups": 88,
+            "recall": 0.7304347826086957,
+            "template_weighted_recall": 0.6704545454545454
+          },
+          "subtype/wrong number": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          }
+        },
+        "adapted_recall": {
+          "all": {
+            "messages": 882,
+            "template_groups": 530,
+            "recall": 0.9648526077097506,
+            "template_weighted_recall": 0.9443396226415094
+          },
+          "explicit_upi_or_bhim_mentions": {
+            "messages": 6,
+            "template_groups": 5,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/English": {
+            "messages": 817,
+            "template_groups": 476,
+            "recall": 0.9767441860465116,
+            "template_weighted_recall": 0.9611344537815126
+          },
+          "language/French": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Hindi": {
+            "messages": 56,
+            "template_groups": 47,
+            "recall": 0.875,
+            "template_weighted_recall": 0.8723404255319149
+          },
+          "language/Spanish": {
+            "messages": 1,
+            "template_groups": 1,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Unknown": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.5,
+            "template_weighted_recall": 0.5
+          },
+          "language/unknown": {
+            "messages": 4,
+            "template_groups": 4,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "subtype/banking": {
+            "messages": 571,
+            "template_groups": 294,
+            "recall": 0.9929947460595446,
+            "template_weighted_recall": 0.9863945578231292
+          },
+          "subtype/delivery": {
+            "messages": 8,
+            "template_groups": 8,
+            "recall": 0.875,
+            "template_weighted_recall": 0.875
+          },
+          "subtype/government": {
+            "messages": 26,
+            "template_groups": 19,
+            "recall": 0.8461538461538461,
+            "template_weighted_recall": 0.8157894736842105
+          },
+          "subtype/others": {
+            "messages": 160,
+            "template_groups": 125,
+            "recall": 0.8625,
+            "template_weighted_recall": 0.832
+          },
+          "subtype/telecom": {
+            "messages": 115,
+            "template_groups": 88,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "subtype/wrong number": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          }
+        },
+        "adapted_mendeley": {
+          "accuracy": 0.9698581560283688,
+          "macro_f1": 0.8937658086594257,
+          "classes": {
+            "ham": {
+              "precision": 0.9836901121304791,
+              "recall": 0.9958720330237358,
+              "f1-score": 0.9897435897435898,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.8481012658227848,
+              "recall": 0.7790697674418605,
+              "f1-score": 0.8121212121212121,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.9117647058823529,
+              "recall": 0.8493150684931506,
+              "f1-score": 0.8794326241134752,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.5155271249170235,
+          "smishing_average_precision": 0.9369345842985127,
+          "smishing_brier": 0.011985896629619151,
+          "reliability_curve": [
+            [
+              0.0003716432807371078,
+              0.0
+            ],
+            [
+              0.0008229974238386311,
+              0.0
+            ],
+            [
+              0.0013139288724024923,
+              0.0
+            ],
+            [
+              0.0018769852242211654,
+              0.0
+            ],
+            [
+              0.002643413529725575,
+              0.0
+            ],
+            [
+              0.0037903925413266186,
+              0.0
+            ],
+            [
+              0.00590479329939443,
+              0.008928571428571428
+            ],
+            [
+              0.010613590732549036,
+              0.008849557522123894
+            ],
+            [
+              0.03247968159178999,
+              0.017699115044247787
+            ],
+            [
+              0.6398620236642942,
+              0.6106194690265486
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              965,
+              2,
+              2
+            ],
+            [
+              15,
+              67,
+              4
+            ],
+            [
+              1,
+              10,
+              62
+            ]
+          ]
+        },
+        "calibration_precision_target_met": true
+      },
+      "xlmr": {
+        "zero_shot_recall": {
+          "all": {
+            "messages": 882,
+            "template_groups": 530,
+            "recall": 0.86281179138322,
+            "template_weighted_recall": 0.7996540880503145
+          },
+          "explicit_upi_or_bhim_mentions": {
+            "messages": 6,
+            "template_groups": 5,
+            "recall": 0.8333333333333334,
+            "template_weighted_recall": 0.8
+          },
+          "language/English": {
+            "messages": 817,
+            "template_groups": 476,
+            "recall": 0.8824969400244798,
+            "template_weighted_recall": 0.8231442577030812
+          },
+          "language/French": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Hindi": {
+            "messages": 56,
+            "template_groups": 47,
+            "recall": 0.5892857142857143,
+            "template_weighted_recall": 0.5531914893617021
+          },
+          "language/Spanish": {
+            "messages": 1,
+            "template_groups": 1,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/Unknown": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.5,
+            "template_weighted_recall": 0.5
+          },
+          "language/unknown": {
+            "messages": 4,
+            "template_groups": 4,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "subtype/banking": {
+            "messages": 571,
+            "template_groups": 294,
+            "recall": 0.9422066549912435,
+            "template_weighted_recall": 0.9013605442176871
+          },
+          "subtype/delivery": {
+            "messages": 8,
+            "template_groups": 8,
+            "recall": 0.375,
+            "template_weighted_recall": 0.375
+          },
+          "subtype/government": {
+            "messages": 26,
+            "template_groups": 19,
+            "recall": 0.7692307692307693,
+            "template_weighted_recall": 0.7368421052631579
+          },
+          "subtype/others": {
+            "messages": 160,
+            "template_groups": 125,
+            "recall": 0.6375,
+            "template_weighted_recall": 0.578
+          },
+          "subtype/telecom": {
+            "messages": 115,
+            "template_groups": 88,
+            "recall": 0.8521739130434782,
+            "template_weighted_recall": 0.8295454545454546
+          },
+          "subtype/wrong number": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          }
+        },
+        "adapted_recall": {
+          "all": {
+            "messages": 882,
+            "template_groups": 530,
+            "recall": 0.9863945578231292,
+            "template_weighted_recall": 0.9773584905660377
+          },
+          "explicit_upi_or_bhim_mentions": {
+            "messages": 6,
+            "template_groups": 5,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/English": {
+            "messages": 817,
+            "template_groups": 476,
+            "recall": 0.98531211750306,
+            "template_weighted_recall": 0.9747899159663865
+          },
+          "language/French": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Hindi": {
+            "messages": 56,
+            "template_groups": 47,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Spanish": {
+            "messages": 1,
+            "template_groups": 1,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Unknown": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/unknown": {
+            "messages": 4,
+            "template_groups": 4,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "subtype/banking": {
+            "messages": 571,
+            "template_groups": 294,
+            "recall": 0.9964973730297724,
+            "template_weighted_recall": 0.9931972789115646
+          },
+          "subtype/delivery": {
+            "messages": 8,
+            "template_groups": 8,
+            "recall": 0.875,
+            "template_weighted_recall": 0.875
+          },
+          "subtype/government": {
+            "messages": 26,
+            "template_groups": 19,
+            "recall": 0.9230769230769231,
+            "template_weighted_recall": 0.8947368421052632
+          },
+          "subtype/others": {
+            "messages": 160,
+            "template_groups": 125,
+            "recall": 0.95625,
+            "template_weighted_recall": 0.944
+          },
+          "subtype/telecom": {
+            "messages": 115,
+            "template_groups": 88,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "subtype/wrong number": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          }
+        },
+        "adapted_mendeley": {
+          "accuracy": 0.9618794326241135,
+          "macro_f1": 0.8638845297884199,
+          "classes": {
+            "ham": {
+              "precision": 0.9968586387434555,
+              "recall": 0.9824561403508771,
+              "f1-score": 0.9896049896049897,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.8117647058823529,
+              "recall": 0.8023255813953488,
+              "f1-score": 0.8070175438596491,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.7272727272727273,
+              "recall": 0.8767123287671232,
+              "f1-score": 0.7950310559006211,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.37362748579510857,
+          "smishing_average_precision": 0.8620831555928926,
+          "smishing_brier": 0.019045303429239532,
+          "reliability_curve": [
+            [
+              1.1581633017401016e-05,
+              0.0
+            ],
+            [
+              5.5465478751924814e-05,
+              0.0
+            ],
+            [
+              0.00015732722832991462,
+              0.0
+            ],
+            [
+              0.00033219922332837753,
+              0.0
+            ],
+            [
+              0.0006872468859144478,
+              0.0
+            ],
+            [
+              0.001403615999268967,
+              0.0
+            ],
+            [
+              0.0034126018607438372,
+              0.008928571428571428
+            ],
+            [
+              0.00974864406419851,
+              0.0
+            ],
+            [
+              0.045905278803631586,
+              0.035398230088495575
+            ],
+            [
+              0.659345306700473,
+              0.6017699115044248
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              952,
+              7,
+              10
+            ],
+            [
+              3,
+              69,
+              14
+            ],
+            [
+              0,
+              9,
+              64
+            ]
+          ]
+        },
+        "calibration_precision_target_met": true
+      },
+      "hybrid_xlmr": {
+        "zero_shot_recall": {
+          "all": {
+            "messages": 882,
+            "template_groups": 530,
+            "recall": 0.8038548752834467,
+            "template_weighted_recall": 0.719811320754717
+          },
+          "explicit_upi_or_bhim_mentions": {
+            "messages": 6,
+            "template_groups": 5,
+            "recall": 0.8333333333333334,
+            "template_weighted_recall": 0.8
+          },
+          "language/English": {
+            "messages": 817,
+            "template_groups": 476,
+            "recall": 0.8555691554467564,
+            "template_weighted_recall": 0.782563025210084
+          },
+          "language/French": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Hindi": {
+            "messages": 56,
+            "template_groups": 47,
+            "recall": 0.14285714285714285,
+            "template_weighted_recall": 0.1702127659574468
+          },
+          "language/Spanish": {
+            "messages": 1,
+            "template_groups": 1,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/Unknown": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "language/unknown": {
+            "messages": 4,
+            "template_groups": 4,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          },
+          "subtype/banking": {
+            "messages": 571,
+            "template_groups": 294,
+            "recall": 0.9089316987740805,
+            "template_weighted_recall": 0.8520408163265306
+          },
+          "subtype/delivery": {
+            "messages": 8,
+            "template_groups": 8,
+            "recall": 0.375,
+            "template_weighted_recall": 0.375
+          },
+          "subtype/government": {
+            "messages": 26,
+            "template_groups": 19,
+            "recall": 0.23076923076923078,
+            "template_weighted_recall": 0.3157894736842105
+          },
+          "subtype/others": {
+            "messages": 160,
+            "template_groups": 125,
+            "recall": 0.56875,
+            "template_weighted_recall": 0.48
+          },
+          "subtype/telecom": {
+            "messages": 115,
+            "template_groups": 88,
+            "recall": 0.782608695652174,
+            "template_weighted_recall": 0.7386363636363636
+          },
+          "subtype/wrong number": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 0.0,
+            "template_weighted_recall": 0.0
+          }
+        },
+        "adapted_recall": {
+          "all": {
+            "messages": 882,
+            "template_groups": 530,
+            "recall": 0.981859410430839,
+            "template_weighted_recall": 0.970754716981132
+          },
+          "explicit_upi_or_bhim_mentions": {
+            "messages": 6,
+            "template_groups": 5,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/English": {
+            "messages": 817,
+            "template_groups": 476,
+            "recall": 0.9828641370869033,
+            "template_weighted_recall": 0.9705882352941176
+          },
+          "language/French": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Hindi": {
+            "messages": 56,
+            "template_groups": 47,
+            "recall": 0.9642857142857143,
+            "template_weighted_recall": 0.9680851063829787
+          },
+          "language/Spanish": {
+            "messages": 1,
+            "template_groups": 1,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/Unknown": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "language/unknown": {
+            "messages": 4,
+            "template_groups": 4,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "subtype/banking": {
+            "messages": 571,
+            "template_groups": 294,
+            "recall": 0.9964973730297724,
+            "template_weighted_recall": 0.9931972789115646
+          },
+          "subtype/delivery": {
+            "messages": 8,
+            "template_groups": 8,
+            "recall": 0.875,
+            "template_weighted_recall": 0.875
+          },
+          "subtype/government": {
+            "messages": 26,
+            "template_groups": 19,
+            "recall": 0.9230769230769231,
+            "template_weighted_recall": 0.8947368421052632
+          },
+          "subtype/others": {
+            "messages": 160,
+            "template_groups": 125,
+            "recall": 0.93125,
+            "template_weighted_recall": 0.916
+          },
+          "subtype/telecom": {
+            "messages": 115,
+            "template_groups": 88,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          },
+          "subtype/wrong number": {
+            "messages": 2,
+            "template_groups": 2,
+            "recall": 1.0,
+            "template_weighted_recall": 1.0
+          }
+        },
+        "adapted_mendeley": {
+          "accuracy": 0.9707446808510638,
+          "macro_f1": 0.8909787741811526,
+          "classes": {
+            "ham": {
+              "precision": 0.9917525773195877,
+              "recall": 0.9927760577915377,
+              "f1-score": 0.9922640536358948,
+              "support": 969.0
+            },
+            "spam": {
+              "precision": 0.8333333333333334,
+              "recall": 0.813953488372093,
+              "f1-score": 0.8235294117647058,
+              "support": 86.0
+            },
+            "smishing": {
+              "precision": 0.8513513513513513,
+              "recall": 0.863013698630137,
+              "f1-score": 0.8571428571428571,
+              "support": 73.0
+            }
+          },
+          "threshold": 0.45972320947421463,
+          "smishing_average_precision": 0.9200280197065455,
+          "smishing_brier": 0.013402381240550248,
+          "reliability_curve": [
+            [
+              0.0003484017635709597,
+              0.0
+            ],
+            [
+              0.0007058208986919473,
+              0.0
+            ],
+            [
+              0.0010804397860275441,
+              0.0
+            ],
+            [
+              0.0015097257865011836,
+              0.0
+            ],
+            [
+              0.0022523134263867243,
+              0.0
+            ],
+            [
+              0.0035398577913414823,
+              0.0
+            ],
+            [
+              0.005864026567979673,
+              0.008928571428571428
+            ],
+            [
+              0.011210340717844217,
+              0.0
+            ],
+            [
+              0.042021875403758735,
+              0.017699115044247787
+            ],
+            [
+              0.6418508087578454,
+              0.6194690265486725
+            ]
+          ],
+          "confusion_matrix": [
+            [
+              962,
+              4,
+              3
+            ],
+            [
+              8,
+              70,
+              8
+            ],
+            [
+              0,
+              10,
+              63
+            ]
+          ]
+        },
+        "calibration_precision_target_met": true
+      }
+    }
+  }
+}

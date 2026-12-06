@@ -33,7 +33,14 @@ def create_app(detector=None, reviewer_token=None):
     async def lifespan(app):
         if detector is None:
             torch.set_num_threads(int(os.getenv("FRAUD_THREADS", "2")))
-        app.state.detector = detector or Detector.load(os.getenv("FRAUD_MODEL_DIR", "artifacts/muril"))
+        public_artifact = os.getenv("FRAUD_PUBLIC_ARTIFACT")
+        if detector is None and public_artifact:
+            from .public_predict import load_public_analyzer
+
+            app.state.analyze = load_public_analyzer(public_artifact)
+        else:
+            loaded = detector or Detector.load(os.getenv("FRAUD_MODEL_DIR", "artifacts/muril"))
+            app.state.analyze = lambda text, explain: analyze(loaded, text, explain)
         yield
 
     app = FastAPI(title="SMS and UPI fraud detection", lifespan=lifespan)
@@ -49,7 +56,7 @@ def create_app(detector=None, reviewer_token=None):
     @app.post("/predict")
     def predict(message: Message):
         try:
-            return analyze(app.state.detector, message.text, message.explain)
+            return app.state.analyze(message.text, message.explain)
         except ValueError as exc:
             raise HTTPException(status_code=400, detail=str(exc)) from exc
 

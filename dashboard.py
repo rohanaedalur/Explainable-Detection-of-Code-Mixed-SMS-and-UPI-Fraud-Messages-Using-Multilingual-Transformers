@@ -27,7 +27,7 @@ if submitted:
 
     label, risk = st.columns(2)
     label.metric("Classification", result["classification"].title())
-    risk.metric("Estimated fraud probability", f'{result["fraud_risk"]:.1%}')
+    risk.metric(result.get("risk_label", "Estimated fraud probability"), f'{result["fraud_risk"]:.1%}')
     if result["tactics"]:
         st.write("Likely tactics", ", ".join(item["category"].replace("_", " ") for item in result["tactics"]))
     st.subheader("Message evidence")
