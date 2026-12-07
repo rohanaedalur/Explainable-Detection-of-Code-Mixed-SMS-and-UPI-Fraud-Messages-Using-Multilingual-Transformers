@@ -2,6 +2,28 @@
 
 This research prototype classifies SMS and payment-related messages as legitimate, suspicious, or fraudulent. It also estimates the probability of fraud, predicts one or more fraud tactics, and explains its decision with highlighted words and structured security signals.
 
+## Contextual model for payment alerts
+
+This profile fine-tunes XLM-R's final encoder block and classifier on message text. It uses the published benchmark, a separate set of historical Indian banking alerts, and authored contrasts between completed transactions or safety reminders and phishing requests. The scorer uses the token sequence. The API keeps masked message text and LIME explanations.
+
+Start the API with the trained checkpoint. XLM-R's pretrained weights are loaded from the Hugging Face cache or downloaded on first use.
+
+```sh
+FRAUD_CONTEXT_DIR=models/context python -m uvicorn fraud.api:app --host 127.0.0.1 --port 8000 --no-access-log
+```
+
+In a second terminal, activate the same environment and run `python -m streamlit run dashboard.py`.
+
+To reproduce training, run the public dataset build and the context trainer. The trainer downloads and SHA-256 verifies the pinned banking workbook. The public banking data includes historical `ham` and `spam` labels. Raw examples and the workbook stay in the local cache.
+
+```sh
+python -m pip install 'xlrd>=2,<3'
+python -m fraud.public_data --cache artifacts/public
+python -m fraud.context_train --data artifacts/public/benchmark.json --output artifacts/context --report artifacts/context/results.json
+```
+
+Use `--checkpoint` for a local pretrained XLM-R directory and `--baseline artifacts/public/heads.joblib` to compare against the prior India-adapted hybrid. See [contextual evaluation](reports/CONTEXT_RESULTS.md) and the [historical Indian SMS corpus mirror](https://github.com/shshnk158/Multilingual-SMS-spam-detection-using-RNN/tree/7d9fcdb9260c67e489a443ef0154a3bac936e489).
+
 ## Public SMS benchmark
 
 The primary benchmark trains from published messages and uses the original **ham**, **spam**, and **smishing** labels. It evaluates a character/word TF-IDF classifier, frozen MuRIL and XLM-R with trained scoring heads, and calibrated lexical–transformer ensembles. It uses roughly 600, 1,800, and 3,408 training messages and one fixed holdout of 1,128 messages from 1,072 template groups.

@@ -33,8 +33,16 @@ def create_app(detector=None, reviewer_token=None):
     async def lifespan(app):
         if detector is None:
             torch.set_num_threads(int(os.getenv("FRAUD_THREADS", "2")))
+        context_dir = os.getenv("FRAUD_CONTEXT_DIR")
         public_artifact = os.getenv("FRAUD_PUBLIC_ARTIFACT")
-        if detector is None and public_artifact:
+        if detector is None and context_dir:
+            from .context_model import ContextDetector
+            from .public_predict import analyze_public
+
+            contextual = ContextDetector.load(context_dir, os.getenv("FRAUD_PUBLIC_CHECKPOINT"))
+            app.state.analyze = lambda text, explain: analyze_public(
+                text, explain, contextual.predict, contextual.threshold, include_signals=False)
+        elif detector is None and public_artifact:
             from .public_predict import load_public_analyzer
 
             app.state.analyze = load_public_analyzer(public_artifact)

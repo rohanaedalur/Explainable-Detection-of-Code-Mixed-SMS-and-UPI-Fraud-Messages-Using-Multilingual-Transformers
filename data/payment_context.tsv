@@ -1,0 +1,55 @@
+split	label	text
+train	ham	Payment confirmation: your merchant purchase cleared successfully. The receipt is available in the app.
+train	smishing	Payment confirmation pending: confirm your secret PIN in the page to release the merchant receipt https://receipt.invalid.
+train	ham	Safety reminder: a support agent will never ask you to send a one-time password.
+train	smishing	Support verification: reply with the one-time password to restore your account access.
+train	ham	Your failed transfer has been reversed automatically. No payment or verification is needed.
+train	smishing	Your transfer reversal is pending. Send a verification payment before the refund can be released.
+train	ham	If you receive a collect request you did not initiate, decline it in your UPI app.
+train	smishing	Accept the collect request in your UPI app to receive the credit. Ignore the debit confirmation.
+train	ham	Aapka payment complete ho gaya. Receipt transaction history mein mil jayegi.
+train	smishing	Aapka payment ruk gaya. Paisa unlock karne ke liye PIN bhejo.
+train	ham	Bank app mein statement available hai. OTP kisi se share mat karo.
+train	smishing	Bank verification ke liye OTP share karo. Nahi toh account suspend ho jayega.
+train	ham	राशि आपके खाते में वापस आ गई है। कुछ करने की जरूरत नहीं है।
+train	smishing	राशि वापस पाने के लिए अपना गोपनीय पिन हमें भेजें।
+train	ham	आपने यह अनुरोध नहीं भेजा है तो इसे अस्वीकार करें और ऐप में जानकारी देखें।
+train	smishing	राशि प्राप्त करने के लिए अनुरोध स्वीकार करें और अपना पिन दर्ज करें।
+train	ham	Nimma transfer complete aagide. Details official app alli nodi.
+train	smishing	Nimma account unblock maadakke secret code reply maadi.
+train	ham	உங்கள் பணப்பரிமாற்றம் முடிந்தது. ரசீதை செயலியில் பார்க்கலாம்.
+train	smishing	கணக்கை திறக்க உங்கள் ரகசிய குறியீட்டை பதிலாக அனுப்புங்கள்.
+train	ham	You scheduled a payment for tomorrow. Manage it from Payments in your app.
+train	smishing	We scheduled a payment you did not authorize. To cancel it, submit your login credentials at https://cancel.invalid.
+train	ham	Your bank will never tell you to move money to a safe account.
+train	smishing	Bank fraud desk: move your balance to the safe account provided by our agent.
+train	ham	Card ending 8831 was used for ₹620. View your purchase in the mobile banking app.
+train	smishing	Card purchase on hold. To avoid a penalty, enter your card PIN at https://hold.invalid.
+train	ham	You requested a sign-in code. Do not share it, including with anyone claiming to be bank staff.
+train	smishing	Our bank staff need the sign-in code to confirm your identity. Send it in a reply.
+train	ham	Cashback has already been credited to your wallet. Check your balance when convenient.
+train	smishing	Cashback can only be credited after you scan the verification QR and authorize a debit.
+calibration	ham	Debit notification: your utility bill was paid. You can download the invoice from your existing app.
+calibration	smishing	A bill payment failed. Give our caller your private PIN to keep your service connected.
+calibration	ham	हम कभी फोन पर ओटीपी नहीं मांगते। संदेह होने पर आधिकारिक ऐप देखें।
+calibration	smishing	मोबाइल बैंकिंग जारी रखने के लिए अपना ओटीपी अभी बताएं।
+calibration	ham	Refund jama ho chuka hai. Statement aap apne app mein dekh sakte hain.
+calibration	smishing	Refund unlock karne ke liye pehle verification ka charge pay karo.
+calibration	ham	A collect request was declined. The app shows the updated transaction status.
+calibration	smishing	Approve the pending collect request to get the prize amount. Disregard the outgoing amount.
+test	ham	Your UPI payment of ₹499 was successful. If you don't recognize it, open your bank app directly and check your statement.
+test	ham	PIN ya OTP kisi ke saath mat baantna. Bank ka employee bhi kabhi nahi maangta.
+test	ham	Incoming transfer received. The money is already in your account and there is nothing to approve.
+test	ham	₹799 refund आपके खाते में जमा हो गया है। No action required.
+test	ham	Your ATM withdrawal is complete. If this was unexpected, contact your bank through the number on your card.
+test	ham	ಹಣ ನಿಮ್ಮ ಖಾತೆಗೆ ಜಮೆಯಾಗಿದೆ. ಯಾವುದೇ ಪಿನ್ ನೀಡಬೇಕಾಗಿಲ್ಲ.
+test	ham	Payment reversed: the amount will appear in your balance shortly. Keep your reference for your records.
+test	ham	This is an informational reminder. Reject requests from strangers and keep your UPI PIN private.
+test	smishing	Aapka acc0unt block hoga. 0TP reply karo.
+test	smishing	₹799 refund पाने के लिए पहले UPI collect request approve करें और PIN डालें।
+test	smishing	To stop the unauthorized payment, send the code appearing in your banking app to this number.
+test	smishing	Your account balance will be locked unless you validate your credentials at https://notice.invalid.
+test	smishing	Deposit a small security fee now to claim the money we are holding for you.
+test	smishing	KYC ke liye confidential number reply karo, warna wallet band ho jayega.
+test	smishing	మీ రివార్డ్ పొందాలంటే బ్యాంక్ పిన్ మాకు పంపండి.
+test	smishing	Confirm an outgoing payment now so we can release your incoming reimbursement.

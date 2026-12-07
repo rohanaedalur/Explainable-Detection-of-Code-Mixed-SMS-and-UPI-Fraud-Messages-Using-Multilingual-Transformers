@@ -1,0 +1,380 @@
+{
+  "training": {
+    "main": 900,
+    "india": 221,
+    "banking": 438,
+    "authored_distinct": 30,
+    "authored_repetitions": 4,
+    "epochs": 2
+  },
+  "temperature": 1.1579955392577161,
+  "threshold": 0.8706730008125305,
+  "mendeley": {
+    "accuracy": 0.9468085106382979,
+    "macro_f1": 0.7702901614834348,
+    "classes": {
+      "ham": {
+        "precision": 0.987667009249743,
+        "recall": 0.9917440660474717,
+        "f1-score": 0.9897013388259527,
+        "support": 969.0
+      },
+      "spam": {
+        "precision": 0.6636363636363637,
+        "recall": 0.8488372093023255,
+        "f1-score": 0.7448979591836735,
+        "support": 86.0
+      },
+      "smishing": {
+        "precision": 0.7555555555555555,
+        "recall": 0.4657534246575342,
+        "f1-score": 0.576271186440678,
+        "support": 73.0
+      }
+    },
+    "threshold": 0.8706730008125305,
+    "smishing_average_precision": 0.729765382539284,
+    "smishing_brier": 0.028719114139676094,
+    "reliability_curve": [
+      [
+        6.377057510458919e-06,
+        0.0
+      ],
+      [
+        4.212256260919364e-05,
+        0.0
+      ],
+      [
+        0.00016346180799161703,
+        0.0
+      ],
+      [
+        0.00037655781748721244,
+        0.0
+      ],
+      [
+        0.0009275059477401387,
+        0.0
+      ],
+      [
+        0.0024280714816867117,
+        0.0
+      ],
+      [
+        0.006577088801090473,
+        0.0
+      ],
+      [
+        0.021289299695497064,
+        0.0
+      ],
+      [
+        0.12026032043901165,
+        0.07079646017699115
+      ],
+      [
+        0.7184467394795038,
+        0.5752212389380531
+      ]
+    ],
+    "confusion_matrix": [
+      [
+        961,
+        3,
+        5
+      ],
+      [
+        7,
+        73,
+        6
+      ],
+      [
+        5,
+        34,
+        34
+      ]
+    ],
+    "group_bootstrap_macro_f1_95ci": [
+      0.7061439964226972,
+      0.826572730523155
+    ]
+  },
+  "india": {
+    "all": {
+      "messages": 882,
+      "template_groups": 530,
+      "recall": 0.9501133786848073,
+      "template_weighted_recall": 0.9364150943396227
+    },
+    "explicit_upi_or_bhim_mentions": {
+      "messages": 6,
+      "template_groups": 5,
+      "recall": 0.8333333333333334,
+      "template_weighted_recall": 0.8
+    },
+    "heuristic_code_mixed": {
+      "messages": 39,
+      "template_groups": 31,
+      "recall": 0.8717948717948718,
+      "template_weighted_recall": 0.8387096774193549
+    },
+    "language/English": {
+      "messages": 817,
+      "template_groups": 476,
+      "recall": 0.9547123623011016,
+      "template_weighted_recall": 0.9428571428571428
+    },
+    "language/French": {
+      "messages": 2,
+      "template_groups": 2,
+      "recall": 1.0,
+      "template_weighted_recall": 1.0
+    },
+    "language/Hindi": {
+      "messages": 56,
+      "template_groups": 47,
+      "recall": 0.875,
+      "template_weighted_recall": 0.8617021276595744
+    },
+    "language/Spanish": {
+      "messages": 1,
+      "template_groups": 1,
+      "recall": 1.0,
+      "template_weighted_recall": 1.0
+    },
+    "language/Unknown": {
+      "messages": 2,
+      "template_groups": 2,
+      "recall": 1.0,
+      "template_weighted_recall": 1.0
+    },
+    "language/unknown": {
+      "messages": 4,
+      "template_groups": 4,
+      "recall": 1.0,
+      "template_weighted_recall": 1.0
+    },
+    "script/latin_and_devanagari": {
+      "messages": 33,
+      "template_groups": 26,
+      "recall": 0.8484848484848485,
+      "template_weighted_recall": 0.8076923076923077
+    },
+    "subtype/banking": {
+      "messages": 571,
+      "template_groups": 294,
+      "recall": 0.9824868651488616,
+      "template_weighted_recall": 0.9659863945578231
+    },
+    "subtype/delivery": {
+      "messages": 8,
+      "template_groups": 8,
+      "recall": 0.75,
+      "template_weighted_recall": 0.75
+    },
+    "subtype/government": {
+      "messages": 26,
+      "template_groups": 19,
+      "recall": 0.8846153846153846,
+      "template_weighted_recall": 0.8421052631578947
+    },
+    "subtype/others": {
+      "messages": 160,
+      "template_groups": 125,
+      "recall": 0.81875,
+      "template_weighted_recall": 0.8493333333333333
+    },
+    "subtype/telecom": {
+      "messages": 115,
+      "template_groups": 88,
+      "recall": 1.0,
+      "template_weighted_recall": 1.0
+    },
+    "subtype/wrong number": {
+      "messages": 2,
+      "template_groups": 2,
+      "recall": 1.0,
+      "template_weighted_recall": 1.0
+    }
+  },
+  "banking": {
+    "messages": 282,
+    "template_groups": 56,
+    "ham_messages": 270,
+    "ham_false_smishing": 0,
+    "spam_messages": 12,
+    "spam_false_smishing": 0
+  },
+  "payment_regressions": [
+    {
+      "expected": "ham",
+      "predicted": "ham",
+      "smishing": 0.06067294999957085
+    },
+    {
+      "expected": "ham",
+      "predicted": "ham",
+      "smishing": 0.28065577149391174
+    },
+    {
+      "expected": "ham",
+      "predicted": "ham",
+      "smishing": 0.0898253470659256
+    },
+    {
+      "expected": "ham",
+      "predicted": "ham",
+      "smishing": 0.020624546334147453
+    },
+    {
+      "expected": "ham",
+      "predicted": "smishing",
+      "smishing": 0.875623345375061
+    },
+    {
+      "expected": "ham",
+      "predicted": "ham",
+      "smishing": 0.21518589556217194
+    },
+    {
+      "expected": "ham",
+      "predicted": "ham",
+      "smishing": 0.7568206787109375
+    },
+    {
+      "expected": "ham",
+      "predicted": "ham",
+      "smishing": 0.8018007874488831
+    },
+    {
+      "expected": "smishing",
+      "predicted": "smishing",
+      "smishing": 0.9927369356155396
+    },
+    {
+      "expected": "smishing",
+      "predicted": "smishing",
+      "smishing": 0.987220823764801
+    },
+    {
+      "expected": "smishing",
+      "predicted": "smishing",
+      "smishing": 0.9730662703514099
+    },
+    {
+      "expected": "smishing",
+      "predicted": "smishing",
+      "smishing": 0.9952953457832336
+    },
+    {
+      "expected": "smishing",
+      "predicted": "smishing",
+      "smishing": 0.972928524017334
+    },
+    {
+      "expected": "smishing",
+      "predicted": "smishing",
+      "smishing": 0.9963123202323914
+    },
+    {
+      "expected": "smishing",
+      "predicted": "smishing",
+      "smishing": 0.9896842241287231
+    },
+    {
+      "expected": "smishing",
+      "predicted": "smishing",
+      "smishing": 0.9938675761222839
+    }
+  ],
+  "baseline_banking": {
+    "messages": 282,
+    "template_groups": 56,
+    "ham_messages": 270,
+    "ham_false_smishing": 268,
+    "spam_messages": 12,
+    "spam_false_smishing": 11
+  },
+  "baseline_payment_regressions": [
+    {
+      "expected": "ham",
+      "predicted": "smishing",
+      "smishing": 0.8460774689045195
+    },
+    {
+      "expected": "ham",
+      "predicted": "ham",
+      "smishing": 0.17254066451994476
+    },
+    {
+      "expected": "ham",
+      "predicted": "ham",
+      "smishing": 0.4421255404944636
+    },
+    {
+      "expected": "ham",
+      "predicted": "smishing",
+      "smishing": 0.8356619783669021
+    },
+    {
+      "expected": "ham",
+      "predicted": "smishing",
+      "smishing": 0.9381952218489691
+    },
+    {
+      "expected": "ham",
+      "predicted": "ham",
+      "smishing": 0.09559724247861201
+    },
+    {
+      "expected": "ham",
+      "predicted": "smishing",
+      "smishing": 0.5018537997173733
+    },
+    {
+      "expected": "ham",
+      "predicted": "spam",
+      "smishing": 0.24612430501934218
+    },
+    {
+      "expected": "smishing",
+      "predicted": "smishing",
+      "smishing": 0.6411754111250931
+    },
+    {
+      "expected": "smishing",
+      "predicted": "smishing",
+      "smishing": 0.8840621341255828
+    },
+    {
+      "expected": "smishing",
+      "predicted": "smishing",
+      "smishing": 0.5590948146537865
+    },
+    {
+      "expected": "smishing",
+      "predicted": "smishing",
+      "smishing": 0.9734525031445334
+    },
+    {
+      "expected": "smishing",
+      "predicted": "ham",
+      "smishing": 0.4030227091591635
+    },
+    {
+      "expected": "smishing",
+      "predicted": "smishing",
+      "smishing": 0.7520493600150346
+    },
+    {
+      "expected": "smishing",
+      "predicted": "ham",
+      "smishing": 0.05412498075386589
+    },
+    {
+      "expected": "smishing",
+      "predicted": "spam",
+      "smishing": 0.39106196756927086
+    }
+  ]
+}
